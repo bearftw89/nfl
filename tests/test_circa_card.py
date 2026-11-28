@@ -51,3 +51,22 @@ class TestAnonymousAvailability(unittest.TestCase):
         prev2 = {"A-1": ["NE"], "B-1": ["NE"]}
         picks2 = [{"id": "A-1", "pick": "SF"}, {"id": "B-1", "pick": "SF"}]
         self.assertIsNone(resolve_anonymous([["NE", "SF"]], prev2, picks2))
+
+
+class TestSheetEntryCount(unittest.TestCase):
+    def _w(self, text, x, top):
+        return {"text": text, "x0": x, "x1": x + 10, "top": top}
+
+    def test_expected_total(self):
+        from scraper.circa import _expected_total
+        words = [self._w("TEAM", 0, 50), self._w("AVAILABILITY", 20, 50)]
+        for i, (n, pct) in enumerate([(88, "100.0%"), (44, "50.0%"), (22, "25.0%"), (0, "0.0%")]):
+            words += [self._w(str(n), 100 + i * 40, 50), self._w(pct, 100 + i * 40, 58)]
+        self.assertEqual(_expected_total(words), 88)
+
+    def test_expected_total_refuses_when_unreadable_or_inconsistent(self):
+        from scraper.circa import _expected_total
+        self.assertIsNone(_expected_total([self._w("ENTRY", 0, 10)]))
+        words = [self._w("AVAILABILITY", 20, 50), self._w("10", 100, 50), self._w("100.0%", 100, 58),
+                 self._w("5", 140, 50), self._w("100.0%", 140, 58)]          # 10 vs 5 entries
+        self.assertIsNone(_expected_total(words))

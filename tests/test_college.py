@@ -64,3 +64,22 @@ def test_card_line_without_leading_zero():
     assert len(g) == 1
     assert g[0]["fav"]["name"] == "CLEMSON" and g[0]["dog"]["name"] == "CALIFORNIA"
     assert g[0]["dog"]["line"] == 0.5 and g[0]["dog"]["home"]
+
+
+def test_count_table_spilling_onto_a_second_page():
+    # Week 13 2026: the TEAM COUNT table ran onto a second page that repeats the header. Using the last
+    # header read 4 teams and cut every entry row off, so the whole week was rejected as 0 entries.
+    from scraper.college import parse_selections
+    text = ("2026 SUPERCONTEST COLLEGE WEEK 13 SELECTIONS\n"
+            "PLAYER NAME Pick 1 Pick 2\n"
+            "AAA - 1 IOWA UCLA\n"
+            "BBB - 1 IOWA MICHIGAN\n"
+            "TEAM COUNT TEAM COUNT\n"
+            "IOWA 2 UCLA 1\n"
+            "MICHIGAN 1 TEMPLE 0\n"
+            "TEAM COUNT\n"
+            "SAM HOU ST 0\n")
+    entries, table = parse_selections(text)
+    assert [e["id"] for e in entries] == ["AAA-1", "BBB-1"]
+    assert table["IOWA"] == 2 and table["SAM HOU ST"] == 0
+    assert sum(len(e["picks"]) for e in entries) == 4 == sum(table.values())

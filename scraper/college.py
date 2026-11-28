@@ -86,17 +86,31 @@ def _normalize(text):
 
 def count_table(text):
     """{abbreviation: count} from the TEAM COUNT table at the end of a selections sheet."""
-    up = _normalize(text)
-    i = up.rfind("TEAM COUNT")
+    lines = _normalize(text).splitlines()
+    i = _table_start(lines)
     if i < 0:
         return {}
     out = {}
-    for line in up[i:].splitlines():
+    for line in lines[i:]:
         if "TEAM COUNT" in line:
             continue
         for name, n in _COUNT_ROW.findall(line.strip()):
             out[re.sub(r"\s+", " ", name.strip())] = int(n)
     return out
+
+
+def _table_start(lines):
+    """Index of the first TEAM COUNT header after the last entry row, or -1. The table can run onto a
+    second page that repeats the header (week 13 2026: four teams spilled over), so the last header
+    in the file is not the start of the table."""
+    last = -1
+    for k, raw in enumerate(lines):
+        if _ENTRY.match(re.sub(r"^.*?SELECTIONS(?=\S)", "", raw.strip())):
+            last = k
+    for k in range(last + 1, len(lines)):
+        if "TEAM COUNT" in lines[k]:
+            return k
+    return -1
 
 
 def _split_picks(rest, vocab):
@@ -118,12 +132,12 @@ def parse_selections(text, picks_per_entry=7):
     """Returns (entries, table). entries: [{id, picks:[abbr,...]}] (abbreviations, not yet mapped)."""
     table = count_table(text)
     vocab = set(table)
-    body = _normalize(text)
-    cut = body.rfind("TEAM COUNT")
+    lines = _normalize(text).splitlines()
+    cut = _table_start(lines)
     if cut > 0:
-        body = body[:cut]
+        lines = lines[:cut]
     entries, seen = [], set()
-    for raw in body.splitlines():
+    for raw in lines:
         # page headers can glue onto a row: "2026 SUPERCONTEST COLLEGE WEEK 3 SELECTIONS7 HORSEMEN - 2 ..."
         line = re.sub(r"^.*?SELECTIONS(?=\S)", "", raw.strip())
         m = _ENTRY.match(line)

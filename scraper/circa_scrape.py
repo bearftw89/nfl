@@ -270,6 +270,7 @@ def save_survivor_used(week, src, contest="survivor"):
             return True
         anon = []
         used = C.parse_survivor_availability(pdf, anon)
+        field = C.expected_total(pdf)           # the sheet's own entry count (header counts / percentages)
     if not used and anon:
         # blank ENTRY NAME column (Circa's week 7 Grandissimo sheet): rebuild the names from last
         # week's availability + picks; refuse to guess if any row doesn't match exactly one entry
@@ -279,9 +280,14 @@ def save_survivor_used(week, src, contest="survivor"):
             used = C.resolve_anonymous(anon, pu["entries"], pp["entries"]) or {}
             if used:
                 S.log(f"  circa {contest} availability week {week}: entry names were blank in the PDF; matched {len(used)} rows to entries by last week's used teams + picks")
-    if len(used) < MIN_ROWS[contest]:
-        S.log(f"! circa {contest} availability week {week}: only {len(used)} rows; keeping old data, not a run failure")
+    if len(used) < MIN_ROWS[contest] and not (used and field == len(used)):
+        # a field can legitimately fall below the floor (Circa Survivor week 12b: 88 left after Thanksgiving),
+        # so a short parse is trusted only when it equals the entry count the sheet itself prints
+        S.log(f"! circa {contest} availability week {week}: only {len(used)} rows"
+              f"{f' (the sheet says {field})' if field else ''}; keeping old data, not a run failure")
         return True
+    if len(used) < MIN_ROWS[contest]:
+        S.log(f"  circa {contest} availability week {week}: {len(used)} rows, matches the {field} entries the sheet reports")
     out = OUT[contest] / f"week-{week}"
     old = load(out / "used.json")
     if not old or old.get("entries") != used:

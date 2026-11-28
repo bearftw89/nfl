@@ -153,6 +153,29 @@ def parse_survivor_availability(pdf, anon=None):
     return out
 
 
+def _expected_total(words):
+    """Total entries on an availability sheet, from its own header: the TEAM AVAILABILITY row gives, per
+    team, how many entries have not used it, and the next row gives the same as a percentage, so
+    count / percentage is the field size. None unless every team agrees (so nothing is ever guessed)."""
+    anchors = [w for w in words if w["text"] == "AVAILABILITY"]
+    if not anchors:
+        return None
+    top = anchors[0]["top"]
+    nums = sorted((w for w in words if abs(w["top"] - top) < 3 and re.fullmatch(r"\d+", w["text"])),
+                  key=lambda w: w["x0"])
+    pcts = sorted((w for w in words if re.fullmatch(r"\d+(?:\.\d+)?%", w["text"]) and 0 < w["top"] - top < 20),
+                  key=lambda w: w["x0"])
+    if not nums or len(nums) != len(pcts):
+        return None
+    totals = {round(int(n["text"]) / (float(p["text"][:-1]) / 100)) for n, p in zip(nums, pcts)
+              if int(n["text"]) > 0 and float(p["text"][:-1]) > 0}
+    return totals.pop() if len(totals) == 1 else None
+
+
+def expected_total(pdf):
+    return _expected_total(pdf.pages[0].extract_words(use_text_flow=False)) if pdf.pages else None
+
+
 def resolve_anonymous(rows, prev_used, prev_picks):
     """Name the blank-name rows of an availability sheet. A surviving entry's used teams are exactly
     last week's used teams plus the pick it just won with, so each row is matched to the entry whose
