@@ -246,13 +246,13 @@
   {
    "espn_id": "401858538",
    "kickoff": "2026-11-29T00:00Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "1:13 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "INDIANA",
-   "home_score": 10,
+   "home_score": 41,
    "away": "PURDUE",
-   "away_score": 0
+   "away_score": 14
   },
   {
    "espn_id": "401858312",
@@ -400,13 +400,13 @@
   {
    "espn_id": "401856877",
    "kickoff": "2026-11-28T23:15Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "14:18 - 3rd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final/2OT",
    "home": "OKLAHOMA STATE",
-   "home_score": 20,
+   "home_score": 49,
    "away": "KANSAS",
-   "away_score": 24
+   "away_score": 47
   },
   {
    "espn_id": "401862843",
@@ -433,13 +433,13 @@
   {
    "espn_id": "401856874",
    "kickoff": "2026-11-29T02:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 9:30 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "HOUSTON",
-   "home_score": 0,
+   "home_score": 30,
    "away": "BAYLOR",
-   "away_score": 0
+   "away_score": 27
   },
   {
    "espn_id": "401856758",
@@ -477,13 +477,13 @@
   {
    "espn_id": "401856873",
    "kickoff": "2026-11-29T02:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 9:00 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "ARIZONA",
-   "home_score": 0,
+   "home_score": 42,
    "away": "ARIZONA STATE",
-   "away_score": 0
+   "away_score": 21
   },
   {
    "espn_id": "401861969",
@@ -532,13 +532,13 @@
   {
    "espn_id": "401858541",
    "kickoff": "2026-11-29T00:30Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "13:27 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final/2OT",
    "home": "OREGON",
-   "home_score": 3,
+   "home_score": 27,
    "away": "WASHINGTON",
-   "away_score": 3
+   "away_score": 33
   },
   {
    "espn_id": "401858316",
@@ -576,13 +576,13 @@
   {
    "espn_id": "401858315",
    "kickoff": "2026-11-29T00:30Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "6:28 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "CALIFORNIA",
-   "home_score": 6,
+   "home_score": 41,
    "away": "PITTSBURGH",
-   "away_score": 7
+   "away_score": 17
   },
   {
    "espn_id": "401856763",
@@ -598,13 +598,13 @@
   {
    "espn_id": "401856757",
    "kickoff": "2026-11-29T00:30Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "14:01 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "ALABAMA",
-   "home_score": 3,
+   "home_score": 23,
    "away": "AUBURN",
-   "away_score": 14
+   "away_score": 30
   },
   {
    "espn_id": "401870804",
@@ -653,79 +653,79 @@
   {
    "espn_id": "401856765",
    "kickoff": "2026-11-29T00:00Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "0:28 - 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "VANDERBILT",
-   "home_score": 0,
+   "home_score": 12,
    "away": "TENNESSEE",
-   "away_score": 17
+   "away_score": 26
   },
   {
    "espn_id": "401864548",
    "kickoff": "2026-11-29T02:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 9:00 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "UNLV",
-   "home_score": 0,
+   "home_score": 34,
    "away": "NEVADA",
-   "away_score": 0
+   "away_score": 14
   },
   {
    "espn_id": "401864547",
    "kickoff": "2026-11-29T04:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 11:00 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "HAWAII",
-   "home_score": 0,
+   "home_score": 16,
    "away": "SACRAMENTO STATE",
-   "away_score": 0
+   "away_score": 13
   },
   {
    "espn_id": "401860926",
    "kickoff": "2026-11-28T23:00Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "End of 3rd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "COLORADO STATE",
-   "home_score": 21,
+   "home_score": 28,
    "away": "BOISE STATE",
-   "away_score": 28
+   "away_score": 49
   },
   {
    "espn_id": "401860929",
    "kickoff": "2026-11-28T23:30Z",
-   "state": "in",
-   "status": "STATUS_IN_PROGRESS",
-   "detail": "End of 2nd",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "WASHINGTON STATE",
-   "home_score": 10,
+   "home_score": 20,
    "away": "SAN DIEGO STATE",
-   "away_score": 7
+   "away_score": 14
   },
   {
    "espn_id": "401860928",
    "kickoff": "2026-11-29T02:30Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 9:30 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "UTAH STATE",
-   "home_score": 0,
+   "home_score": 37,
    "away": "TEXAS STATE",
-   "away_score": 0
+   "away_score": 31
   },
   {
    "espn_id": "401860927",
    "kickoff": "2026-11-29T03:00Z",
-   "state": "pre",
-   "status": "STATUS_SCHEDULED",
-   "detail": "11/28 - 10:00 PM EST",
+   "state": "post",
+   "status": "STATUS_FINAL",
+   "detail": "Final",
    "home": "FRESNO STATE",
-   "home_score": 0,
+   "home_score": 10,
    "away": "OREGON STATE",
-   "away_score": 0
+   "away_score": 38
   }
  ],
  "unmatched": []
