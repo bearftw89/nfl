@@ -1,0 +1,215 @@
+{
+ "week": 13,
+ "source": "https://www.westgateresorts.com/supercontest/download/2026%20GOLD%20GAME%20SHEET%20WEEK%2013.pdf?contest=/2026/Gold/Card",
+ "count": 13,
+ "games": [
+  {
+   "id": 1,
+   "time_pt": "5:15 PM",
+   "fav": {
+    "num": 1,
+    "abbr": "KC",
+    "home": false,
+    "line": -2.5
+   },
+   "dog": {
+    "num": 2,
+    "abbr": "LAR",
+    "home": true,
+    "line": 2.5
+   }
+  },
+  {
+   "id": 2,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 3,
+    "abbr": "TB",
+    "home": true,
+    "line": -7.0
+   },
+   "dog": {
+    "num": 4,
+    "abbr": "LAC",
+    "home": false,
+    "line": 7.0
+   }
+  },
+  {
+   "id": 3,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 7,
+    "abbr": "CHI",
+    "home": true,
+    "line": -3.5
+   },
+   "dog": {
+    "num": 8,
+    "abbr": "JAX",
+    "home": false,
+    "line": 3.5
+   }
+  },
+  {
+   "id": 4,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 9,
+    "abbr": "GB",
+    "home": false,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 10,
+    "abbr": "NO",
+    "home": true,
+    "line": 6.5
+   }
+  },
+  {
+   "id": 5,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 11,
+    "abbr": "DET",
+    "home": false,
+    "line": -5.5
+   },
+   "dog": {
+    "num": 12,
+    "abbr": "ATL",
+    "home": true,
+    "line": 5.5
+   }
+  },
+  {
+   "id": 6,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 13,
+    "abbr": "CIN",
+    "home": false,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 14,
+    "abbr": "CLE",
+    "home": true,
+    "line": 6.5
+   }
+  },
+  {
+   "id": 7,
+   "time_pt": "10:00 AM",
+   "fav": {
+    "num": 15,
+    "abbr": "WSH",
+    "home": false,
+    "line": -4.5
+   },
+   "dog": {
+    "num": 16,
+    "abbr": "TEN",
+    "home": true,
+    "line": 4.5
+   }
+  },
+  {
+   "id": 8,
+   "time_pt": "1:05 PM",
+   "fav": {
+    "num": 17,
+    "abbr": "DEN",
+    "home": true,
+    "line": -16.5
+   },
+   "dog": {
+    "num": 18,
+    "abbr": "MIA",
+    "home": false,
+    "line": 16.5
+   }
+  },
+  {
+   "id": 9,
+   "time_pt": "1:05 PM",
+   "fav": {
+    "num": 19,
+    "abbr": "PHI",
+    "home": false,
+    "line": -4.5
+   },
+   "dog": {
+    "num": 20,
+    "abbr": "ARI",
+    "home": true,
+    "line": 4.5
+   }
+  },
+  {
+   "id": 10,
+   "time_pt": "1:25 PM",
+   "fav": {
+    "num": 21,
+    "abbr": "BUF",
+    "home": false,
+    "line": -9.5
+   },
+   "dog": {
+    "num": 22,
+    "abbr": "NE",
+    "home": true,
+    "line": 9.5
+   }
+  },
+  {
+   "id": 11,
+   "time_pt": "1:25 PM",
+   "fav": {
+    "num": 23,
+    "abbr": "MIN",
+    "home": true,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 24,
+    "abbr": "CAR",
+    "home": false,
+    "line": 6.5
+   }
+  },
+  {
+   "id": 12,
+   "time_pt": "5:20 PM",
+   "fav": {
+    "num": 25,
+    "abbr": "HOU",
+    "home": false,
+    "line": -2.5
+   },
+   "dog": {
+    "num": 26,
+    "abbr": "PIT",
+    "home": true,
+    "line": 2.5
+   }
+  },
+  {
+   "id": 13,
+   "time_pt": "5:15 PM",
+   "fav": {
+    "num": 27,
+    "abbr": "SEA",
+    "home": true,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 28,
+    "abbr": "DAL",
+    "home": false,
+    "line": 6.5
+   }
+  }
+ ]
+}
