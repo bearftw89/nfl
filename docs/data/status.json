@@ -1,22 +1,20 @@
 {
- "updated": "2026-12-03T10:42:39+00:00",
+ "updated": "2026-12-04T07:16:14+00:00",
  "lines": [
   "! card week 13: couldn't read 1 row(s), those games are missing: [\"5 49'ERS 10:00 AM 6 GIANTS* +6.5\"]",
-  "wrote docs/data/2026/week-13/card.json (13 rows)",
-  "wrote results week 13 (0/14 final)",
+  "wrote results week 13 (1/14 final)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "gold card week 13: 13",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "survivor card week 13: 13",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
-  "circa: found 4 current-season PDFs (millio picks wk12, millio standings wk12, survivor picks wk12, survivor used wk13)",
+  "circa: found 4 current-season PDFs (millio card wk13, millio standings wk12, survivor picks wk12, survivor used wk13)",
+  "circa millio card week 13: 14 games",
   "! circa survivor picks week 12: 88 entries fail the count-table check; keeping old data, not a run failure",
   "! circa survivor availability week 13: only 83 rows; keeping old data, not a run failure"
  ]
