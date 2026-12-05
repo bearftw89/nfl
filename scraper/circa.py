@@ -176,6 +176,35 @@ def expected_total(pdf):
     return _expected_total(pdf.pages[0].extract_words(use_text_flow=False)) if pdf.pages else None
 
 
+def _tol(n):
+    return max(3, int(n * 0.03))
+
+
+def plausible_survivors(used_ids, prev_ids, expected_ids):
+    """Can a short availability list be trusted? Everyone on it must have been alive last week, and its
+    size must be close to the entries whose last pick actually won (a few entries that missed a pick
+    stay alive, so not exact). Both come from data we already hold, independent of this PDF."""
+    used, prev, exp = set(used_ids), set(prev_ids or ()), set(expected_ids or ())
+    if not used or not exp:
+        return False
+    if prev and not used <= prev:
+        return False
+    return abs(len(used) - len(exp)) <= _tol(len(exp))
+
+
+def plausible_picks(pick_ids, used_ids):
+    """A short selections list is trusted when it is made of this week's availability entries and nearly
+    all of them picked (a few can miss the deadline)."""
+    picks, used = set(pick_ids), set(used_ids or ())
+    if not picks or not used:
+        return False
+    # a couple of names ending in a digit come out of the selections sheet with an extra digit
+    # (RTOWNSPORTSSYNDICATE-2 -> -22), so allow a few ids that are not on the list
+    if len(picks - used) > _tol(len(picks)):
+        return False
+    return len(picks & used) >= len(used) - _tol(len(used))
+
+
 def resolve_anonymous(rows, prev_used, prev_picks):
     """Name the blank-name rows of an availability sheet. A surviving entry's used teams are exactly
     last week's used teams plus the pick it just won with, so each row is matched to the entry whose

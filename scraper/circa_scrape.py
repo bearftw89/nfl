@@ -244,13 +244,42 @@ def _text(data):
         return "\n".join((pg.extract_text() or "") for pg in pdf.pages)
 
 
+def _winners(week):
+    """Teams that won in NFL `week`, from the main contest's results, or None unless every game is final."""
+    res = load(DATA / f"week-{week}" / "results.json")
+    games = (res or {}).get("games") or []
+    if not games or any(g.get("state") != "post" for g in games):
+        return None
+    return {g["home"] if g["home_score"] > g["away_score"] else g["away"]
+            for g in games if g["home_score"] != g["away_score"]}
+
+
+def _alive_after(contest, week):
+    """Entries whose pick in week-1 won: roughly who should still be alive in `week`."""
+    prev = load(OUT[contest] / f"week-{week - 1}" / "picks.json")
+    win = _winners(week - 1)
+    if not prev or not win:
+        return None
+    return {e["id"] for e in prev["entries"] if e["pick"] in win}
+
+
 def save_survivor_picks(week, src, contest="survivor"):
     entries, table = C.parse_survivor_selections(_text(_bytes(src)))
     got = Counter(e["pick"] for e in entries)
-    if len(entries) < MIN_ROWS[contest] or (table and got != Counter(table)):
-        S.log(f"! circa {contest} picks week {week}: {len(entries)} entries fail the count-table check; keeping old data, not a run failure")
-        return True
     out = OUT[contest] / f"week-{week}"
+    small = len(entries) < MIN_ROWS[contest]
+    if small:
+        # a field can fall below the floor (Circa Survivor week 12b: 88 left after Thanksgiving); trust a short
+        # list only when it is made of this week's availability entries and nearly all of them picked
+        used = load(out / "used.json")
+        if C.plausible_picks([e["id"] for e in entries], (used or {}).get("entries") or {}):
+            S.log(f"  circa {contest} picks week {week}: {len(entries)} entries, all on this week's availability list")
+            small = False
+    if small or (table and got != Counter(table)):
+        why = ("are below the minimum and do not match the availability list" if small
+               else "fail the count-table check")
+        S.log(f"! circa {contest} picks week {week}: {len(entries)} entries {why}; keeping old data, not a run failure")
+        return True
     old = load(out / "picks.json")
     if not old or old.get("entries") != entries:
         S.write_json(out / "picks.json", {"week": week, "source": str(src), "count": len(entries), "entries": entries})
@@ -280,14 +309,19 @@ def save_survivor_used(week, src, contest="survivor"):
             used = C.resolve_anonymous(anon, pu["entries"], pp["entries"]) or {}
             if used:
                 S.log(f"  circa {contest} availability week {week}: entry names were blank in the PDF; matched {len(used)} rows to entries by last week's used teams + picks")
-    if len(used) < MIN_ROWS[contest] and not (used and field == len(used)):
-        # a field can legitimately fall below the floor (Circa Survivor week 12b: 88 left after Thanksgiving),
-        # so a short parse is trusted only when it equals the entry count the sheet itself prints
-        S.log(f"! circa {contest} availability week {week}: only {len(used)} rows"
-              f"{f' (the sheet says {field})' if field else ''}; keeping old data, not a run failure")
-        return True
     if len(used) < MIN_ROWS[contest]:
-        S.log(f"  circa {contest} availability week {week}: {len(used)} rows, matches the {field} entries the sheet reports")
+        # a field can legitimately fall below the floor (Circa Survivor: 88 left after Thanksgiving, 83 the week
+        # after), so a short parse is trusted only when the sheet's own entry count agrees, or when it is a
+        # plausible set of survivors given last week's availability and picks + results
+        prev = load(OUT[contest] / f"week-{week - 1}" / "used.json")
+        if used and field == len(used):
+            S.log(f"  circa {contest} availability week {week}: {len(used)} rows, matches the {field} entries the sheet reports")
+        elif C.plausible_survivors(used, (prev or {}).get("entries") or {}, _alive_after(contest, week)):
+            S.log(f"  circa {contest} availability week {week}: {len(used)} rows, consistent with who survived week {week - 1}")
+        else:
+            says = f" (the sheet says {field})" if field else ""
+            S.log(f"! circa {contest} availability week {week}: only {len(used)} rows{says}; keeping old data, not a run failure")
+            return True
     out = OUT[contest] / f"week-{week}"
     old = load(out / "used.json")
     if not old or old.get("entries") != used:
@@ -403,7 +437,8 @@ def run():
         S.log(f"! circa {c} {k} week {w}: skipped (beyond week {current + 1}; likely a future-week placeholder link, not this week's real data)")
         del found[(c, k, w)]
     ok = True
-    for (contest, kind, week), src in sorted(found.items()):
+    # week by week, availability before selections: a short selections list is checked against the same week's availability
+    for (contest, kind, week), src in sorted(found.items(), key=lambda kv: (kv[0][0], kv[0][2], kv[0][1] != "used", kv[0][1])):
         saver = SAVERS.get((contest, kind))
         if not saver:
             continue

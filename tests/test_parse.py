@@ -58,3 +58,10 @@ def test_card_misspelled_buccaneers():
     g = parse_card("5 PANTHERS* 10:00 AM 6 BUCCANERS +3\n")
     assert len(g) == 1
     assert g[0]["fav"]["abbr"] == "CAR" and g[0]["dog"]["abbr"] == "TB" and g[0]["dog"]["line"] == 3
+
+
+def test_card_apostrophe_49ers():
+    # Week 13 2026: Westgate printed "49'ERS"; the row used to be dropped as unreadable.
+    g = parse_card("5 49'ERS 10:00 AM 6 GIANTS* +6.5\n")
+    assert len(g) == 1
+    assert g[0]["fav"]["abbr"] == "SF" and g[0]["dog"]["abbr"] == "NYG" and g[0]["dog"]["line"] == 6.5

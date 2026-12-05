@@ -70,3 +70,31 @@ class TestSheetEntryCount(unittest.TestCase):
         words = [self._w("AVAILABILITY", 20, 50), self._w("10", 100, 50), self._w("100.0%", 100, 58),
                  self._w("5", 140, 50), self._w("100.0%", 140, 58)]          # 10 vs 5 entries
         self.assertIsNone(_expected_total(words))
+
+
+class TestShortSurvivorFields(unittest.TestCase):
+    def test_plausible_survivors(self):
+        from scraper.circa import plausible_survivors
+        prev = {f"E{i}": [] for i in range(88)}
+        alive = {f"E{i}" for i in range(83)}
+        # 83 survivors after week 12b, in line with who actually won
+        self.assertTrue(plausible_survivors(list(alive), prev, alive))
+        # a few no-pick entries stay alive, so a small difference is fine
+        self.assertTrue(plausible_survivors(list(alive) + ["E84", "E85"], prev, alive))
+        # a truncated parse (page 1 only) is not
+        self.assertFalse(plausible_survivors(list(alive)[:40], prev, alive))
+        # someone who was not alive last week -> wrong file / wrong week
+        self.assertFalse(plausible_survivors(list(alive)[:82] + ["STRANGER"], prev, alive))
+        # nothing to compare against -> never guess
+        self.assertFalse(plausible_survivors(list(alive), prev, None))
+
+    def test_plausible_picks(self):
+        from scraper.circa import plausible_picks
+        used = {f"E{i}": [] for i in range(88)}
+        self.assertTrue(plausible_picks([f"E{i}" for i in range(88)], used))
+        self.assertTrue(plausible_picks([f"E{i}" for i in range(86)], used))       # 2 missed the deadline
+        self.assertFalse(plausible_picks([f"E{i}" for i in range(40)], used))      # truncated
+        self.assertTrue(plausible_picks([f"E{i}" for i in range(87)] + ["E7-MANGLED"], used))   # one glued-digit id
+        self.assertFalse(plausible_picks([f"X{i}" for i in range(88)], used))                  # wrong file entirely
+        self.assertFalse(plausible_picks(["E1", "NOT-ON-LIST"], used))
+        self.assertFalse(plausible_picks([f"E{i}" for i in range(88)], None))
