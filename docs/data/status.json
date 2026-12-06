@@ -1,21 +1,18 @@
 {
- "updated": "2026-12-06T02:49:28+00:00",
+ "updated": "2026-12-06T11:30:06+00:00",
  "lines": [
-  "wrote docs/data/2026/week-13/picks.json (590 rows)",
+  "wrote results week 13 (1/14 final)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "gold picks week 13: 65",
   "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "survivor picks week 13: 2",
   "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "circa: found 4 current-season PDFs (millio card wk13, millio picks wk13, survivor picks wk13, survivor used wk13)",
-  "circa millio picks week 13: 5644 entries",
   "! circa survivor availability week 13: only 83 rows; keeping old data, not a run failure",
   "! circa survivor picks week 13: 83 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
  ]
