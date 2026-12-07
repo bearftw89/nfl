@@ -2,6 +2,28 @@
  "week": 13,
  "games": [
   {
+   "espn_id": "401873108",
+   "kickoff": "2026-12-08T01:15Z",
+   "state": "pre",
+   "detail": "12/7 - 8:15 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "SEA",
+   "home_score": 0,
+   "away": "DAL",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873096",
+   "kickoff": "2026-12-04T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "status": "STATUS_FINAL",
+   "home": "LAR",
+   "home_score": 10,
+   "away": "KC",
+   "away_score": 17
+  },
+  {
    "espn_id": "401873098",
    "kickoff": "2026-12-06T18:00Z",
    "state": "post",
@@ -125,35 +147,13 @@
   {
    "espn_id": "401873107",
    "kickoff": "2026-12-07T01:20Z",
-   "state": "in",
-   "detail": "12:58 - 1st",
-   "status": "STATUS_IN_PROGRESS",
-   "home": "PIT",
-   "home_score": 0,
-   "away": "HOU",
-   "away_score": 0
-  },
-  {
-   "espn_id": "401873096",
-   "kickoff": "2026-12-04T01:15Z",
    "state": "post",
    "detail": "Final",
    "status": "STATUS_FINAL",
-   "home": "LAR",
-   "home_score": 10,
-   "away": "KC",
-   "away_score": 17
-  },
-  {
-   "espn_id": "401873108",
-   "kickoff": "2026-12-08T01:15Z",
-   "state": "pre",
-   "detail": "12/7 - 8:15 PM EST",
-   "status": "STATUS_SCHEDULED",
-   "home": "SEA",
-   "home_score": 0,
-   "away": "DAL",
-   "away_score": 0
+   "home": "PIT",
+   "home_score": 13,
+   "away": "HOU",
+   "away_score": 10
   }
  ]
 }
