@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-08T22:15:17+00:00",
+ "updated": "2026-12-09T06:49:17+00:00",
  "lines": [
-  "wrote docs/data/2026/week-13/standings.json (596 rows)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
@@ -9,14 +8,11 @@
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "gold standings week 13: 66",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "survivor used-teams through week 13: 2 entries alive",
   "circa survivor used week 13: found at its usual URL",
   "circa: found 5 current-season PDFs (millio picks wk13, millio standings wk13, survivor picks wk13, survivor used wk13, survivor used wk14)",
-  "circa millio standings week 13: 5789 rows",
   "! circa survivor availability week 13: only 83 rows; keeping old data, not a run failure",
   "! circa survivor picks week 13: 83 entries are below the minimum and do not match the availability list; keeping old data, not a run failure",
   "! circa survivor availability week 14: only 72 rows; keeping old data, not a run failure"
