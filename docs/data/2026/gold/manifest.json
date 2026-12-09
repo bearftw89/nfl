@@ -93,6 +93,13 @@
    "standings": true,
    "results": false,
    "overrides": false
+  },
+  "14": {
+   "card": true,
+   "picks": false,
+   "standings": false,
+   "results": false,
+   "overrides": false
   }
  }
 }
