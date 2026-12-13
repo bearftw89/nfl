@@ -22,7 +22,7 @@
     "abbr": "SOUTH FLORIDA",
     "label": "S FLORIDA"
    },
-   "espn_id": "401862824"
+   "espn_id": "401874433"
   },
   {
    "id": 2,
@@ -43,7 +43,7 @@
     "abbr": "UL MONROE",
     "label": "UL MONROE"
    },
-   "espn_id": "401869969"
+   "espn_id": "401874412"
   },
   {
    "id": 3,
@@ -64,7 +64,7 @@
     "abbr": "FLORIDA STATE",
     "label": "FLORIDA ST"
    },
-   "espn_id": "401858293"
+   "espn_id": "401874418"
   },
   {
    "id": 4,
@@ -106,7 +106,7 @@
     "abbr": "COLORADO",
     "label": "COLORADO"
    },
-   "espn_id": "401856860"
+   "espn_id": "401874426"
   },
   {
    "id": 6,
@@ -148,7 +148,7 @@
     "abbr": "MISSISSIPPI STATE",
     "label": "MISS ST"
    },
-   "espn_id": "401856886"
+   "espn_id": "401874427"
   },
   {
    "id": 8,
@@ -211,7 +211,7 @@
     "abbr": "NORTHWESTERN",
     "label": "N` WESTERN"
    },
-   "espn_id": "401858522"
+   "espn_id": "401874417"
   },
   {
    "id": 11,
@@ -232,7 +232,7 @@
     "abbr": "MARYLAND",
     "label": "MARYLAND"
    },
-   "espn_id": "401858520"
+   "espn_id": "401874432"
   },
   {
    "id": 12,
@@ -295,7 +295,7 @@
     "abbr": "VANDERBILT",
     "label": "VANDERBILT"
    },
-   "espn_id": "401856889"
+   "espn_id": "401874406"
   },
   {
    "id": 15,
@@ -337,7 +337,7 @@
     "abbr": "GEORGIA STATE",
     "label": "GEORGIA ST"
    },
-   "espn_id": "401869952"
+   "espn_id": "401874410"
   },
   {
    "id": 17,
@@ -379,7 +379,7 @@
     "abbr": "CHARLOTTE",
     "label": "CHARLOTTE"
    },
-   "espn_id": "401862825"
+   "espn_id": "401874424"
   },
   {
    "id": 19,
@@ -421,7 +421,7 @@
     "abbr": "TROY",
     "label": "TROY"
    },
-   "espn_id": "401871100"
+   "espn_id": "401932016"
   },
   {
    "id": 21,
@@ -442,7 +442,7 @@
     "abbr": "GEORGIA TECH",
     "label": "GEORGIA TECH"
    },
-   "espn_id": "401858297"
+   "espn_id": "401874425"
   },
   {
    "id": 22,
@@ -505,7 +505,7 @@
     "abbr": "PURDUE",
     "label": "PURDUE"
    },
-   "espn_id": "401858519"
+   "espn_id": "401874296"
   },
   {
    "id": 25,
@@ -526,7 +526,7 @@
     "abbr": "MICHIGAN STATE",
     "label": "MICHIGAN ST"
    },
-   "espn_id": "401858521"
+   "espn_id": "401874411"
   },
   {
    "id": 26,
@@ -547,7 +547,7 @@
     "abbr": "RUTGERS",
     "label": "RUTGERS"
    },
-   "espn_id": "401858525"
+   "espn_id": "401874429"
   },
   {
    "id": 27,
@@ -631,7 +631,7 @@
     "abbr": "TULANE",
     "label": "TULANE"
    },
-   "espn_id": "401862828"
+   "espn_id": "401874415"
   },
   {
    "id": 31,
@@ -652,7 +652,7 @@
     "abbr": "UTEP",
     "label": "UTEP"
    },
-   "espn_id": "401864540"
+   "espn_id": "401874415"
   },
   {
    "id": 32,
@@ -694,7 +694,7 @@
     "abbr": "SAM HOUSTON STATE",
     "label": "SAM HOU ST"
    },
-   "espn_id": "401870769"
+   "espn_id": "401874403"
   },
   {
    "id": 34,
@@ -757,7 +757,7 @@
     "abbr": "MICHIGAN",
     "label": "MICHIGAN"
    },
-   "espn_id": "401858523"
+   "espn_id": "401874426"
   },
   {
    "id": 37,
@@ -778,7 +778,7 @@
     "abbr": "FLORIDA INT'L",
     "label": "FLA INT'L"
    },
-   "espn_id": "401871060"
+   "espn_id": "401874409"
   },
   {
    "id": 38,
@@ -799,7 +799,7 @@
     "abbr": "SOUTHERN MISS",
     "label": "SO MISS"
    },
-   "espn_id": "401871099"
+   "espn_id": "401874433"
   },
   {
    "id": 39,
@@ -820,7 +820,7 @@
     "abbr": "CALIFORNIA",
     "label": "CAL"
    },
-   "espn_id": "401858295"
+   "espn_id": "401874417"
   },
   {
    "id": 40,
@@ -862,7 +862,7 @@
     "abbr": "ARKANSAS",
     "label": "ARKANSAS"
    },
-   "espn_id": "401856882"
+   "espn_id": "401874424"
   },
   {
    "id": 42,
@@ -1009,7 +1009,7 @@
     "abbr": "TEXAS A&M",
     "label": "TEXAS A & M"
    },
-   "espn_id": "401856888"
+   "espn_id": "401874296"
   },
   {
    "id": 49,
@@ -1093,7 +1093,7 @@
     "abbr": "WESTERN KENTUCKY",
     "label": "W KENTUCKY"
    },
-   "espn_id": "401870752"
+   "espn_id": "401874412"
   },
   {
    "id": 53,
@@ -1114,7 +1114,7 @@
     "abbr": "BOSTON COLLEGE",
     "label": "BOSTON COLL"
    },
-   "espn_id": "401858294"
+   "espn_id": "401874320"
   },
   {
    "id": 54,
@@ -1198,7 +1198,7 @@
     "abbr": "SAN JOSE STATE",
     "label": "SAN JOSE ST"
    },
-   "espn_id": "401864538"
+   "espn_id": "401874413"
   },
   {
    "id": 58,
@@ -1240,7 +1240,7 @@
     "abbr": "SAN DIEGO STATE",
     "label": "SAN DIEGO ST"
    },
-   "espn_id": "401860915"
+   "espn_id": "401874416"
   },
   {
    "id": 60,
@@ -1282,7 +1282,7 @@
     "abbr": "HAWAII",
     "label": "HAWAII"
    },
-   "espn_id": "401864537"
+   "espn_id": "401923399"
   }
  ]
 }
