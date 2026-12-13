@@ -1,18 +1,23 @@
 {
- "updated": "2026-12-12T10:34:00+00:00",
+ "updated": "2026-12-13T02:22:47+00:00",
  "lines": [
+  "wrote docs/data/2026/week-14/picks.json (590 rows)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
-  "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
+  "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+  "gold picks week 14: 65",
   "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "circa: found 4 current-season PDFs (millio card wk14, millio standings wk13, survivor picks wk13, survivor used wk14)",
+  "circa survivor picks week 14: found at its usual URL",
+  "circa: found 5 current-season PDFs (millio card wk14, millio picks wk14, survivor picks wk13, survivor picks wk14, survivor used wk14)",
+  "circa millio picks week 14: 5659 entries",
   "! circa survivor picks week 13: 83 entries are below the minimum and do not match the availability list; keeping old data, not a run failure",
-  "! circa survivor availability week 14: only 72 rows; keeping old data, not a run failure"
+  "! circa survivor availability week 14: only 72 rows; keeping old data, not a run failure",
+  "! circa survivor picks week 14: 72 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
  ]
 }
