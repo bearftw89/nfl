@@ -1,20 +1,25 @@
 {
- "updated": "2026-12-15T02:50:36+00:00",
+ "updated": "2026-12-15T22:45:36+00:00",
  "lines": [
-  "wrote results week 14 (14/15 final)",
+  "wrote docs/data/2026/week-14/standings.json (596 rows)",
+  "wrote results week 14 (15/15 final)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
-  "college results week 11: 60/61 final",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
-  "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
+  "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+  "gold standings week 14: 66",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
-  "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
-  "circa: found 4 current-season PDFs (millio card wk14, millio picks wk14, survivor picks wk14, survivor used wk14)",
+  "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
+  "survivor used-teams through week 14: 2 entries alive",
+  "circa survivor used week 14: found at its usual URL",
+  "circa: found 5 current-season PDFs (millio picks wk14, millio standings wk14, survivor picks wk14, survivor used wk14, survivor used wk15)",
+  "circa millio standings week 14: 5789 rows",
   "! circa survivor availability week 14: only 72 rows; keeping old data, not a run failure",
-  "! circa survivor picks week 14: 72 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
+  "! circa survivor picks week 14: 72 entries are below the minimum and do not match the availability list; keeping old data, not a run failure",
+  "! circa survivor availability week 15: only 71 rows; keeping old data, not a run failure"
  ]
 }

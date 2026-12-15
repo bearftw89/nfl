@@ -2,17 +2,6 @@
  "week": 14,
  "games": [
   {
-   "espn_id": "401873123",
-   "kickoff": "2026-12-15T01:15Z",
-   "state": "in",
-   "detail": "Halftime",
-   "status": "STATUS_HALFTIME",
-   "home": "JAX",
-   "home_score": 17,
-   "away": "PIT",
-   "away_score": 6
-  },
-  {
    "espn_id": "401873109",
    "kickoff": "2026-12-11T01:15Z",
    "state": "post",
@@ -165,6 +154,17 @@
    "home_score": 37,
    "away": "BUF",
    "away_score": 40
+  },
+  {
+   "espn_id": "401873123",
+   "kickoff": "2026-12-15T01:15Z",
+   "state": "post",
+   "detail": "Final",
+   "status": "STATUS_FINAL",
+   "home": "JAX",
+   "home_score": 27,
+   "away": "PIT",
+   "away_score": 9
   }
  ]
 }
