@@ -72,6 +72,11 @@
    "card": true,
    "picks": true,
    "used": true
+  },
+  "15": {
+   "card": true,
+   "picks": false,
+   "used": false
   }
  }
 }
