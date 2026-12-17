@@ -1,0 +1,279 @@
+{
+ "week": 15,
+ "source": "https://www.circasports.com/wp-content/uploads/2026/12/Circa-Sports-Million-VIII-Contest-Point-Spreads-Week-15.pdf",
+ "count": 16,
+ "games": [
+  {
+   "id": 1,
+   "time_pt": "5:15 PM",
+   "neutral": false,
+   "fav": {
+    "num": 1,
+    "abbr": "SF",
+    "home": false,
+    "line": -10
+   },
+   "dog": {
+    "num": 2,
+    "abbr": "LAC",
+    "home": true,
+    "line": 10.0
+   }
+  },
+  {
+   "id": 2,
+   "time_pt": "2:00 PM",
+   "neutral": false,
+   "fav": {
+    "num": 3,
+    "abbr": "SEA",
+    "home": false,
+    "line": -11.5
+   },
+   "dog": {
+    "num": 4,
+    "abbr": "PHI",
+    "home": true,
+    "line": 11.5
+   }
+  },
+  {
+   "id": 3,
+   "time_pt": "5:20 PM",
+   "neutral": false,
+   "fav": {
+    "num": 5,
+    "abbr": "BUF",
+    "home": true,
+    "line": -3
+   },
+   "dog": {
+    "num": 6,
+    "abbr": "CHI",
+    "home": false,
+    "line": 3.0
+   }
+  },
+  {
+   "id": 4,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 7,
+    "abbr": "WSH",
+    "home": true,
+    "line": -5.5
+   },
+   "dog": {
+    "num": 8,
+    "abbr": "ATL",
+    "home": false,
+    "line": 5.5
+   }
+  },
+  {
+   "id": 5,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 9,
+    "abbr": "GB",
+    "home": true,
+    "line": -13.5
+   },
+   "dog": {
+    "num": 10,
+    "abbr": "MIA",
+    "home": false,
+    "line": 13.5
+   }
+  },
+  {
+   "id": 6,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 11,
+    "abbr": "CIN",
+    "home": false,
+    "line": -3.5
+   },
+   "dog": {
+    "num": 12,
+    "abbr": "CAR",
+    "home": true,
+    "line": 3.5
+   }
+  },
+  {
+   "id": 7,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 13,
+    "abbr": "NYG",
+    "home": true,
+    "line": -3
+   },
+   "dog": {
+    "num": 14,
+    "abbr": "CLE",
+    "home": false,
+    "line": 3.0
+   }
+  },
+  {
+   "id": 8,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 15,
+    "abbr": "HOU",
+    "home": true,
+    "line": -3
+   },
+   "dog": {
+    "num": 16,
+    "abbr": "JAX",
+    "home": false,
+    "line": 3.0
+   }
+  },
+  {
+   "id": 9,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 17,
+    "abbr": "IND",
+    "home": false,
+    "line": -1.5
+   },
+   "dog": {
+    "num": 18,
+    "abbr": "TEN",
+    "home": true,
+    "line": 1.5
+   }
+  },
+  {
+   "id": 10,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 19,
+    "abbr": "TB",
+    "home": true,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 20,
+    "abbr": "NO",
+    "home": false,
+    "line": 6.5
+   }
+  },
+  {
+   "id": 11,
+   "time_pt": "10:00 AM",
+   "neutral": false,
+   "fav": {
+    "num": 21,
+    "abbr": "PIT",
+    "home": true,
+    "line": -2.5
+   },
+   "dog": {
+    "num": 22,
+    "abbr": "BAL",
+    "home": false,
+    "line": 2.5
+   }
+  },
+  {
+   "id": 12,
+   "time_pt": "1:05 PM",
+   "neutral": false,
+   "fav": {
+    "num": 23,
+    "abbr": "NYJ",
+    "home": false,
+    "line": -5.5
+   },
+   "dog": {
+    "num": 24,
+    "abbr": "ARI",
+    "home": true,
+    "line": 5.5
+   }
+  },
+  {
+   "id": 13,
+   "time_pt": "1:25 PM",
+   "neutral": false,
+   "fav": {
+    "num": 25,
+    "abbr": "LAR",
+    "home": true,
+    "line": -3.5
+   },
+   "dog": {
+    "num": 26,
+    "abbr": "DAL",
+    "home": false,
+    "line": 3.5
+   }
+  },
+  {
+   "id": 14,
+   "time_pt": "1:25 PM",
+   "neutral": false,
+   "fav": {
+    "num": 27,
+    "abbr": "DEN",
+    "home": false,
+    "line": -6.5
+   },
+   "dog": {
+    "num": 28,
+    "abbr": "LV",
+    "home": true,
+    "line": 6.5
+   }
+  },
+  {
+   "id": 15,
+   "time_pt": "5:20 PM",
+   "neutral": false,
+   "fav": {
+    "num": 29,
+    "abbr": "MIN",
+    "home": true,
+    "line": -4.5
+   },
+   "dog": {
+    "num": 30,
+    "abbr": "DET",
+    "home": false,
+    "line": 4.5
+   }
+  },
+  {
+   "id": 16,
+   "time_pt": "5:15 PM",
+   "neutral": false,
+   "fav": {
+    "num": 31,
+    "abbr": "KC",
+    "home": true,
+    "line": -10.5
+   },
+   "dog": {
+    "num": 32,
+    "abbr": "NE",
+    "home": false,
+    "line": 10.5
+   }
+  }
+ ]
+}
