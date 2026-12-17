@@ -1,14 +1,11 @@
 {
- "updated": "2026-12-17T01:20:05+00:00",
+ "updated": "2026-12-17T07:38:39+00:00",
  "lines": [
-  "wrote docs/data/2026/week-15/card.json (16 rows)",
-  "wrote results week 15 (0/16 final)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
-  "gold card week 15: 16",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
   "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
