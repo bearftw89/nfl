@@ -4,13 +4,13 @@
   {
    "espn_id": "401873124",
    "kickoff": "2026-12-18T01:15Z",
-   "state": "pre",
-   "detail": "12/17 - 8:15 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "9:57 - 2nd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "LAC",
-   "home_score": 0,
+   "home_score": 7,
    "away": "SF",
-   "away_score": 0
+   "away_score": 20
   },
   {
    "espn_id": "401873125",
