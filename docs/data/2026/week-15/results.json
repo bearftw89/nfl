@@ -4,13 +4,13 @@
   {
    "espn_id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
-   "state": "pre",
-   "detail": "12/19 - 5:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "7:10 - 4th",
+   "status": "STATUS_IN_PROGRESS",
    "home": "PHI",
-   "home_score": 0,
+   "home_score": 17,
    "away": "SEA",
-   "away_score": 0
+   "away_score": 22
   },
   {
    "espn_id": "401873126",
