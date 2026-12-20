@@ -4,24 +4,24 @@
   {
    "espn_id": "401873125",
    "kickoff": "2026-12-19T22:00Z",
-   "state": "in",
-   "detail": "7:10 - 4th",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "detail": "Final",
+   "status": "STATUS_FINAL",
    "home": "PHI",
    "home_score": 17,
    "away": "SEA",
-   "away_score": 22
+   "away_score": 25
   },
   {
    "espn_id": "401873126",
    "kickoff": "2026-12-20T01:20Z",
-   "state": "pre",
-   "detail": "12/19 - 8:20 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "post",
+   "detail": "Final",
+   "status": "STATUS_FINAL",
    "home": "BUF",
-   "home_score": 0,
+   "home_score": 34,
    "away": "CHI",
-   "away_score": 0
+   "away_score": 28
   },
   {
    "espn_id": "401873124",

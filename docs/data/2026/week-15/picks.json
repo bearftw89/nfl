@@ -1,0 +1,5498 @@
+{
+ "week": 15,
+ "source": "https://www.westgateresorts.com/supercontest/download/2026%20SUPERCONTEST%20SELECTIONS%20WEEK%2015.pdf?contest=/2026/SuperContest/Selections",
+ "count": 549,
+ "fetched": "2026-12-20T04:51:05+00:00",
+ "entries": [
+  {
+   "id": "$80K FRIDAY ALAN-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "CIN",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "$JAR-1",
+   "picks": [
+    "WSH",
+    "HOU",
+    "TEN",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "'@THEPAGEKC-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "JAX",
+    "BAL",
+    "LAR"
+   ]
+  },
+  {
+   "id": "'@THEPAGEKC-2",
+   "picks": [
+    "SEA",
+    "IND",
+    "NYJ",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "'@TODDQSPORTS-1",
+   "picks": [
+    "LAC",
+    "NYG",
+    "NYJ",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "'@VIEWFROMVEGAS-1",
+   "picks": [
+    "LAC",
+    "PHI",
+    "MIA",
+    "CAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "01 CORONA JAMMERS-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "NO",
+    "PIT",
+    "NE"
+   ]
+  },
+  {
+   "id": "1 EYED KING-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "LAR",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "1 EYED KING-2",
+   "picks": [
+    "BUF",
+    "PIT",
+    "LAR",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "1 EYED KING-3",
+   "picks": [
+    "GB",
+    "PIT",
+    "LAR",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "1 YARD SHORT-1",
+   "picks": [
+    "WSH",
+    "CIN",
+    "CLE",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "2 DYE 4-1",
+   "picks": [
+    "BUF",
+    "ATL",
+    "BAL",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "2 DYE 4-2",
+   "picks": [
+    "BUF",
+    "ATL",
+    "BAL",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "2 MAN ADVANTAGE-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CIN",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "2 P.I.C.-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "HOU",
+    "TEN",
+    "BAL"
+   ]
+  },
+  {
+   "id": "2 P.I.C.-2",
+   "picks": [
+    "JAX",
+    "TEN",
+    "NO",
+    "NYJ",
+    "KC"
+   ]
+  },
+  {
+   "id": "206 SEAHAWKS-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "CIN",
+    "IND",
+    "LAR"
+   ]
+  },
+  {
+   "id": "2345 WILLIAMS. BOYS-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "CLE",
+    "JAX",
+    "PIT"
+   ]
+  },
+  {
+   "id": "24GOBLUE-1",
+   "picks": [
+    "WSH",
+    "CAR",
+    "TB",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "2NDAND20-1",
+   "picks": [
+    "LAC",
+    "BUF",
+    "GB",
+    "TEN",
+    "BAL"
+   ]
+  },
+  {
+   "id": "2NDAND20-2",
+   "picks": [
+    "SEA",
+    "BUF",
+    "GB",
+    "DAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "2WONG1WANG-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "WSH",
+    "NO",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "3POINTDOG-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "LAR",
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "3RD WARD COUGARS-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "DEN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "3WAYCHOP-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "CAR",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "3WAYCHOP-2",
+   "picks": [
+    "IND",
+    "PIT",
+    "ARI",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "4THNGOAL-1",
+   "picks": [
+    "PHI",
+    "CLE",
+    "DAL",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "5NICEPIX-1",
+   "picks": [
+    "JAX",
+    "PIT",
+    "LV",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "7 CROOOKED ZEBRAS-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "JAX",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "7 CROOOKED ZEBRAS-2",
+   "picks": [
+    "SEA",
+    "PIT",
+    "DEN",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "76 RAIDERS-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "id": "83 DGL-1",
+   "picks": [
+    "WSH",
+    "CAR",
+    "CLE",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "888INFINITY-1",
+   "picks": [
+    "ATL",
+    "CLE",
+    "JAX",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "90 PIECE PUZZLE-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "HOU",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "91ACES-1",
+   "picks": [
+    "CHI",
+    "HOU",
+    "IND",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "91ACES-2",
+   "picks": [
+    "CHI",
+    "IND",
+    "DAL",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "A GOLF PRO-1",
+   "picks": [
+    "SF",
+    "GB",
+    "CIN",
+    "LAR",
+    "DEN"
+   ]
+  },
+  {
+   "id": "ACCORSI-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "HOU",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "ACCORSI-2",
+   "picks": [
+    "MIA",
+    "CAR",
+    "JAX",
+    "DAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "ACCORSI-3",
+   "picks": [
+    "WSH",
+    "CLE",
+    "JAX",
+    "PIT",
+    "NE"
+   ]
+  },
+  {
+   "id": "ACCORSI-4",
+   "picks": [
+    "CHI",
+    "CIN",
+    "JAX",
+    "PIT",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "ACCORSI-5",
+   "picks": [
+    "CHI",
+    "WSH",
+    "JAX",
+    "IND",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "ACKATTACK-1",
+   "picks": [
+    "SEA",
+    "GB",
+    "CIN",
+    "JAX",
+    "PIT"
+   ]
+  },
+  {
+   "id": "AGAINST THE WIND-1",
+   "picks": [
+    "PHI",
+    "ATL",
+    "CAR",
+    "NYG",
+    "LV"
+   ]
+  },
+  {
+   "id": "ALL NEVADA TRENDS-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "NYG",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "ALL OR NOTHING-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "CIN",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "ALMA-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CIN",
+    "TB",
+    "KC"
+   ]
+  },
+  {
+   "id": "ALMA-2",
+   "picks": [
+    "WSH",
+    "CLE",
+    "IND",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "ALMA-3",
+   "picks": [
+    "CAR",
+    "HOU",
+    "TEN",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "AMARILLO BY MORNING-1",
+   "picks": [
+    "LAC",
+    "WSH",
+    "CLE",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "AMARILLO BY MORNING-2",
+   "picks": [
+    "WSH",
+    "MIA",
+    "CLE",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "AMCIC1-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "NO",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "AMICI2-1",
+   "picks": [
+    "CIN",
+    "PIT",
+    "DAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "AND THEN-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "PIT",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "ANGEL OF VENGEANCE-1",
+   "picks": [
+    "ATL",
+    "NYG",
+    "NO",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "ANGEL OF VENGEANCE-2",
+   "picks": [
+    "ATL",
+    "NYG",
+    "HOU",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "APFM3-1",
+   "picks": [
+    "SF",
+    "BUF",
+    "MIA",
+    "CIN",
+    "TEN"
+   ]
+  },
+  {
+   "id": "APFM3-2",
+   "picks": [
+    "CHI",
+    "GB",
+    "CAR",
+    "IND",
+    "ARI"
+   ]
+  },
+  {
+   "id": "APFM3-3",
+   "picks": [
+    "BUF",
+    "CIN",
+    "TEN",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "ARCHIE263-1",
+   "picks": [
+    "WSH",
+    "CAR",
+    "NYG",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "AZSTEALTH-1",
+   "picks": [
+    "NYG",
+    "HOU",
+    "NO",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "BABA YAGA-1",
+   "picks": [
+    "LAC",
+    "PHI",
+    "NYG",
+    "JAX",
+    "PIT"
+   ]
+  },
+  {
+   "id": "BANGKOK COWBOY-1",
+   "picks": [
+    "CHI",
+    "NYG",
+    "NO",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "BAXTER-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "BAL",
+    "LAR",
+    "DEN"
+   ]
+  },
+  {
+   "id": "BEAT THE BOOKS-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "CLE",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "BEEFARONI-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "HOU",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "BEEFARONI-2",
+   "picks": [
+    "HOU",
+    "TEN",
+    "NO",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "BEND THE KNEE-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "BENNY STROUP-1",
+   "picks": [
+    "CLE",
+    "HOU",
+    "IND",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "BERNARD-1",
+   "picks": [
+    "WSH",
+    "GB",
+    "LAR",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "BGA-1",
+   "picks": [
+    "SEA",
+    "CIN",
+    "NYG",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "BIFF SLAYER-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "JAX",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "BIFF SLAYER-2",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CAR",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "BIFF SLAYER-3",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CAR",
+    "HOU",
+    "LV"
+   ]
+  },
+  {
+   "id": "BIFF SLAYER-4",
+   "picks": [
+    "SEA",
+    "GB",
+    "CIN",
+    "CLE",
+    "LAR"
+   ]
+  },
+  {
+   "id": "BIFF SLAYER-5",
+   "picks": [
+    "SF",
+    "SEA",
+    "CLE",
+    "JAX",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "BIFFS ALMANAC-1",
+   "picks": [
+    "LAC",
+    "CHI",
+    "ATL",
+    "NYG",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BIG LIB-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "BUF",
+    "CIN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BIG LIB-2",
+   "picks": [
+    "SEA",
+    "BUF",
+    "JAX",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "BIG PAPI COVERS-1",
+   "picks": [
+    "NYG",
+    "JAX",
+    "TEN",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BIGGS-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "HOU",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "BISHOPSPICKS-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "HOU",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "BISHOPSPICKS-2",
+   "picks": [
+    "CHI",
+    "CLE",
+    "HOU",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BLAIR ROSE-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "CLE",
+    "HOU",
+    "KC"
+   ]
+  },
+  {
+   "id": "BLMK-1",
+   "picks": [
+    "CAR",
+    "CLE",
+    "PIT",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BLUEMARLIN77-1",
+   "picks": [
+    "TEN",
+    "NO",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "BLUEMARLIN77-2",
+   "picks": [
+    "SEA",
+    "BUF",
+    "ATL",
+    "MIA",
+    "ARI"
+   ]
+  },
+  {
+   "id": "BMILLER1632-1",
+   "picks": [
+    "SF",
+    "PHI",
+    "CIN",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "BON JON-1",
+   "picks": [
+    "CLE",
+    "JAX",
+    "PIT",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "BOO ROO-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "NO",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "BOXFIELD BOYS-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "JAX",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "BRANDO AND DINKS-1",
+   "picks": [
+    "NYG",
+    "IND",
+    "LAR",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BRETTFAVRE444-1",
+   "picks": [
+    "CIN",
+    "HOU",
+    "IND",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BROCKTONS FINEST-1",
+   "picks": [
+    "CIN",
+    "PIT",
+    "NYJ",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "BRONCOBOYS-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CLE",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "BUD BUNDY-1",
+   "picks": [
+    "WSH",
+    "NYJ",
+    "DAL",
+    "DEN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "BUDFROGS531-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "NO",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "BUFFOLOO-1",
+   "picks": [
+    "SEA",
+    "HOU",
+    "IND",
+    "PIT",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "BUZZ1036-1",
+   "picks": [
+    "ATL",
+    "CAR",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "C.J.T.-1",
+   "picks": [
+    "BUF",
+    "JAX",
+    "IND",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "CALIDREAMING-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "CLE",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "CALIDREAMING-2",
+   "picks": [
+    "SEA",
+    "CHI",
+    "GB",
+    "PIT",
+    "KC"
+   ]
+  },
+  {
+   "id": "CAM BENNETT-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CAR",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "CAPENJ-1",
+   "picks": [
+    "CLE",
+    "LAR",
+    "LV",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "CB ELITE-1",
+   "picks": [
+    "BUF",
+    "IND",
+    "TB",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "CHAMPAGNE-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "NYG",
+    "ARI",
+    "LAR"
+   ]
+  },
+  {
+   "id": "CHICHON-1",
+   "picks": [
+    "SF",
+    "BUF",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "CHICKENS-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CLE",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "CHICKENS-2",
+   "picks": [
+    "SF",
+    "SEA",
+    "GB",
+    "DEN",
+    "KC"
+   ]
+  },
+  {
+   "id": "CHICKSDIGTHELONGBALL-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "CIN",
+    "CLE",
+    "HOU"
+   ]
+  },
+  {
+   "id": "CHOPPER-1",
+   "picks": [
+    "WSH",
+    "CIN",
+    "NYG",
+    "TEN",
+    "LV"
+   ]
+  },
+  {
+   "id": "CINCYWEST-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "CIN",
+    "NYG",
+    "LAR"
+   ]
+  },
+  {
+   "id": "CINCYWEST-2",
+   "picks": [
+    "SEA",
+    "CIN",
+    "NYG",
+    "IND",
+    "DEN"
+   ]
+  },
+  {
+   "id": "COBIA SPORTS-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "NYG",
+    "HOU",
+    "LV"
+   ]
+  },
+  {
+   "id": "COBIA SPORTS-2",
+   "picks": [
+    "BUF",
+    "CIN",
+    "BAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "COBIA SPORTS-3",
+   "picks": [
+    "BUF",
+    "CIN",
+    "NYG",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "CODE 6 CHARLES-1",
+   "picks": [
+    "CAR",
+    "JAX",
+    "ARI",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "CONCRETEMIKE-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CIN",
+    "CLE",
+    "DET"
+   ]
+  },
+  {
+   "id": "CONCUSSION CITY-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "NO",
+    "DET"
+   ]
+  },
+  {
+   "id": "CORBIN BERNSEN-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "BAL",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "CORNBELTERS-1",
+   "picks": [
+    "LAC",
+    "HOU",
+    "TB",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "CPT MEHRENS-1",
+   "picks": [
+    "CLE",
+    "TB",
+    "NYJ",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "CRUNCHY GRANOLA-1",
+   "picks": [
+    "WSH",
+    "PIT",
+    "NYJ",
+    "DET",
+    "KC"
+   ]
+  },
+  {
+   "id": "CURLY Q LINK-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "GB",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "CYMAX HERO-1",
+   "picks": [
+    "LAC",
+    "PHI",
+    "ATL",
+    "HOU",
+    "LV"
+   ]
+  },
+  {
+   "id": "DADDY AND DONUTZ-1",
+   "picks": [
+    "LAC",
+    "BUF",
+    "PIT",
+    "DEN",
+    "NE"
+   ]
+  },
+  {
+   "id": "DADDY O.-1",
+   "picks": [
+    "WSH",
+    "GB",
+    "CAR",
+    "TEN",
+    "PIT"
+   ]
+  },
+  {
+   "id": "DADDYSBACK-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "WSH",
+    "MIA",
+    "LAR"
+   ]
+  },
+  {
+   "id": "DALLAS NATE-1",
+   "picks": [
+    "SEA",
+    "CAR",
+    "HOU",
+    "TEN",
+    "LV"
+   ]
+  },
+  {
+   "id": "DANDY'S 9ERS-1",
+   "picks": [
+    "SEA",
+    "GB",
+    "CIN",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "DANDY'S 9ERS-2",
+   "picks": [
+    "CHI",
+    "JAX",
+    "LAR",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "DARK PASSENGER-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "HOU",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "DARTBOARD CAPPER-1",
+   "picks": [
+    "CHI",
+    "NYG",
+    "JAX",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "DAWGS-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "CIN",
+    "TEN",
+    "LV"
+   ]
+  },
+  {
+   "id": "DEAD PRESIDENTS-1",
+   "picks": [
+    "SEA",
+    "CLE",
+    "JAX",
+    "ARI",
+    "MIN"
+   ]
+  },
+  {
+   "id": "DEAD PRESIDENTS-2",
+   "picks": [
+    "SEA",
+    "CIN",
+    "CLE",
+    "TB",
+    "LV"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-1",
+   "picks": [
+    "GB",
+    "CLE",
+    "HOU",
+    "IND",
+    "LV"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-2",
+   "picks": [
+    "LAC",
+    "SEA",
+    "WSH",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-3",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "HOU",
+    "PIT"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-4",
+   "picks": [
+    "PHI",
+    "CHI",
+    "CIN",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-5",
+   "picks": [
+    "WSH",
+    "CIN",
+    "CLE",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "DEGENERATE PARADISE-6",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "HOU",
+    "NE"
+   ]
+  },
+  {
+   "id": "DETOUR MAMAS PIZA-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "DETOUR MAMAS PIZA-2",
+   "picks": [
+    "WSH",
+    "CIN",
+    "NYG",
+    "PIT",
+    "NE"
+   ]
+  },
+  {
+   "id": "DFLEMING221-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "TEN",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "DFLEMING221-2",
+   "picks": [
+    "TEN",
+    "PIT",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "DIAPER MONEY PICKS 6-1",
+   "picks": [
+    "TEN",
+    "NO",
+    "LAR",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "DIBEARS-1",
+   "picks": [
+    "SEA",
+    "NO",
+    "LAR",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "DISMAL-1",
+   "picks": [
+    "BUF",
+    "ATL",
+    "CAR",
+    "NYG",
+    "MIN"
+   ]
+  },
+  {
+   "id": "DK-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CIN",
+    "JAX",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "DNRAPP-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "NYJ",
+    "DEN"
+   ]
+  },
+  {
+   "id": "DQ MIKE FROM BUFFALO-1",
+   "picks": [
+    "NYG",
+    "IND",
+    "BAL",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "DR. C TX-1",
+   "picks": [
+    "LAC",
+    "TB",
+    "PIT",
+    "DET",
+    "KC"
+   ]
+  },
+  {
+   "id": "DR. C TX-2",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CLE",
+    "JAX",
+    "LAR"
+   ]
+  },
+  {
+   "id": "DR. C TX-3",
+   "picks": [
+    "LAC",
+    "PHI",
+    "GB",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "DREWSIEWON-1",
+   "picks": [
+    "CIN",
+    "HOU",
+    "IND",
+    "BAL",
+    "LAR"
+   ]
+  },
+  {
+   "id": "DROVEALONGWAY4THIS-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "JAX",
+    "NO",
+    "ARI"
+   ]
+  },
+  {
+   "id": "DSI-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "GB",
+    "CIN",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "DSI-2",
+   "picks": [
+    "GB",
+    "CIN",
+    "TEN",
+    "NYJ",
+    "LAR"
+   ]
+  },
+  {
+   "id": "EAST WEST STORY-1",
+   "picks": [
+    "PHI",
+    "CIN",
+    "BAL",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "EASTYAKIMADALE-1",
+   "picks": [
+    "MIA",
+    "HOU",
+    "LAR",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "EASYGARY-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "BAL",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "EL DUQUE DOMINGO-1",
+   "picks": [
+    "CAR",
+    "IND",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "ELBALDOANDTHEPATMAN-1",
+   "picks": [
+    "CHI",
+    "CLE",
+    "TB",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "ELVEE TRIBUTE-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "IND",
+    "NO",
+    "DEN"
+   ]
+  },
+  {
+   "id": "ENCHANTED FORK-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "PIT",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "ENCHANTED FORK-2",
+   "picks": [
+    "GB",
+    "TEN",
+    "PIT",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "ERSPORTS-1",
+   "picks": [
+    "CLE",
+    "HOU",
+    "ARI",
+    "DEN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "ESTIMATED PROFIT-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "CAR",
+    "TEN",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "EXCELLENTO-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "EZ PICKS-1",
+   "picks": [
+    "JAX",
+    "IND",
+    "PIT",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "FAB 5-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "NYJ",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "FAB 5-2",
+   "picks": [
+    "SEA",
+    "CHI",
+    "GB",
+    "PIT",
+    "KC"
+   ]
+  },
+  {
+   "id": "FADE MATERIAL-1",
+   "picks": [
+    "PHI",
+    "MIA",
+    "HOU",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "FADE MATERIAL-2",
+   "picks": [
+    "HOU",
+    "ARI",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "FARELLA1-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "BUF",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "FARMBOYS7917-1",
+   "picks": [
+    "TEN",
+    "PIT",
+    "NYJ",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "FEZZIK-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "IND",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "FEZZIK-2",
+   "picks": [
+    "BUF",
+    "IND",
+    "PIT",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "FISH FOOD-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "CLE",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "FLAGMASTERS-1",
+   "picks": [
+    "PHI",
+    "CAR",
+    "HOU",
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "FNS UNITED-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "NYG",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "FOOTBALLCONTESTSHOW-1",
+   "picks": [
+    "BUF",
+    "JAX",
+    "TEN",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "FOOTSTEPS-1",
+   "picks": [
+    "SEA",
+    "CLE",
+    "IND",
+    "NYJ",
+    "DEN"
+   ]
+  },
+  {
+   "id": "FOR SANAE-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "PIT",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "FOR SANAE-2",
+   "picks": [
+    "CIN",
+    "JAX",
+    "PIT",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "FOURNEWS-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "CLE",
+    "HOU",
+    "LAR"
+   ]
+  },
+  {
+   "id": "FOURNEWS-2",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "HOU",
+    "NO"
+   ]
+  },
+  {
+   "id": "FOXYODDS-1",
+   "picks": [
+    "CHI",
+    "CLE",
+    "PIT",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "FRANK B-1",
+   "picks": [
+    "GB",
+    "JAX",
+    "IND",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "FRUITY PICKS-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "BAL",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "GAMBLINGRATS-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "CAR",
+    "NO",
+    "LAR"
+   ]
+  },
+  {
+   "id": "GAMEDAYPUERTORICO-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "ARI",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "GAMEDAYPUERTORICO-2",
+   "picks": [
+    "GB",
+    "CIN",
+    "CLE",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "GAMEDAYPUERTORICO-3",
+   "picks": [
+    "SEA",
+    "CAR",
+    "NO",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "GARF7-1",
+   "picks": [
+    "WSH",
+    "GB",
+    "CIN",
+    "NYG",
+    "DET"
+   ]
+  },
+  {
+   "id": "GATOR 1980-1",
+   "picks": [
+    "SEA",
+    "GB",
+    "BAL",
+    "DAL",
+    "KC"
+   ]
+  },
+  {
+   "id": "GENTLEMENS WORD-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "NYG",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "GOGLESS-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "WSH",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "GOLDEN SOUL-1",
+   "picks": [
+    "WSH",
+    "CIN",
+    "NYG",
+    "HOU",
+    "TEN"
+   ]
+  },
+  {
+   "id": "GREEK ITALIAN-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "CIN",
+    "CLE",
+    "LAR"
+   ]
+  },
+  {
+   "id": "GREEK ITALIAN-2",
+   "picks": [
+    "BUF",
+    "NYG",
+    "BAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "GREEK ITALIAN-3",
+   "picks": [
+    "SEA",
+    "BUF",
+    "WSH",
+    "GB",
+    "PIT"
+   ]
+  },
+  {
+   "id": "GREER-1",
+   "picks": [
+    "LAC",
+    "BUF",
+    "GB",
+    "DAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "GREG-1",
+   "picks": [
+    "PHI",
+    "ATL",
+    "GB",
+    "TEN",
+    "TB"
+   ]
+  },
+  {
+   "id": "GRIFFEY18-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "HOU",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "GRINFA$GRINDER-1",
+   "picks": [
+    "WSH",
+    "GB",
+    "CLE",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "GRUMMY-1",
+   "picks": [
+    "LAC",
+    "CAR",
+    "JAX",
+    "BAL",
+    "DAL"
+   ]
+  },
+  {
+   "id": "GUAYITO-1",
+   "picks": [
+    "NYG",
+    "IND",
+    "BAL",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "HAMMER157-1",
+   "picks": [
+    "SEA",
+    "JAX",
+    "PIT",
+    "NYJ",
+    "DET"
+   ]
+  },
+  {
+   "id": "HARD RIG-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "HARDFOUR 22 DT-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "TEN",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "HAWAIIAN HAMMAH-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "NYG",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "HAWAIIAN HAMMAH-2",
+   "picks": [
+    "CHI",
+    "CIN",
+    "CLE",
+    "JAX",
+    "DET"
+   ]
+  },
+  {
+   "id": "HAZELTON FREELAND-1",
+   "picks": [
+    "LAC",
+    "WSH",
+    "CAR",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "HAZELTON FREELAND-2",
+   "picks": [
+    "LAC",
+    "WSH",
+    "CAR",
+    "HOU",
+    "DET"
+   ]
+  },
+  {
+   "id": "HEATWAVE-1",
+   "picks": [
+    "LAC",
+    "MIA",
+    "JAX",
+    "TEN",
+    "TB"
+   ]
+  },
+  {
+   "id": "HEATWAVE-2",
+   "picks": [
+    "PHI",
+    "IND",
+    "BAL",
+    "ARI",
+    "KC"
+   ]
+  },
+  {
+   "id": "HEATWAVE-3",
+   "picks": [
+    "SF",
+    "NYG",
+    "IND",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "HEINEKEN21-1",
+   "picks": [
+    "BUF",
+    "ATL",
+    "CLE",
+    "BAL",
+    "DEN"
+   ]
+  },
+  {
+   "id": "HIPPOBOY320-1",
+   "picks": [
+    "LAC",
+    "SEA",
+    "TB",
+    "NYJ",
+    "DEN"
+   ]
+  },
+  {
+   "id": "HITMAN-1",
+   "picks": [
+    "BUF",
+    "IND",
+    "TB",
+    "NYJ",
+    "KC"
+   ]
+  },
+  {
+   "id": "HITMAN-2",
+   "picks": [
+    "BUF",
+    "CAR",
+    "CLE",
+    "IND",
+    "KC"
+   ]
+  },
+  {
+   "id": "HITMAN-3",
+   "picks": [
+    "BUF",
+    "CAR",
+    "CLE",
+    "IND",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "HOUSTON69-1",
+   "picks": [
+    "ATL",
+    "CLE",
+    "TB",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "HUFFLEPUFF-1",
+   "picks": [
+    "PHI",
+    "WSH",
+    "GB",
+    "BAL",
+    "LAR"
+   ]
+  },
+  {
+   "id": "HUFFLEPUFF-2",
+   "picks": [
+    "BUF",
+    "GB",
+    "CIN",
+    "NYG",
+    "DET"
+   ]
+  },
+  {
+   "id": "HUFFLEPUFF-3",
+   "picks": [
+    "SF",
+    "SEA",
+    "BUF",
+    "GB",
+    "JAX"
+   ]
+  },
+  {
+   "id": "HUMBLE HANDICAPPER-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "NYG",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "IAIO-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "IND",
+    "NO",
+    "LV"
+   ]
+  },
+  {
+   "id": "IBETICAN-1",
+   "picks": [
+    "SF",
+    "CIN",
+    "JAX",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "IBETICAN-2",
+   "picks": [
+    "SEA",
+    "NYG",
+    "JAX",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "IDA MO SOTA-1",
+   "picks": [
+    "NYG",
+    "IND",
+    "PIT",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "INDIANAJET-1",
+   "picks": [
+    "ATL",
+    "MIA",
+    "IND",
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "id": "INSANE MONEY-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CLE",
+    "HOU",
+    "KC"
+   ]
+  },
+  {
+   "id": "INSANE MONEY-2",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CAR",
+    "CLE",
+    "HOU"
+   ]
+  },
+  {
+   "id": "IT AINT BREEZY-1",
+   "picks": [
+    "MIA",
+    "CIN",
+    "JAX",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "ITS ON-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "CIN",
+    "TEN",
+    "TB"
+   ]
+  },
+  {
+   "id": "JACKROBJOHN-1",
+   "picks": [
+    "PHI",
+    "NYG",
+    "IND",
+    "BAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "JAISHIYAS-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "WSH",
+    "CAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "JAKESTROJANS-1",
+   "picks": [
+    "WSH",
+    "CLE",
+    "IND",
+    "NYJ",
+    "LAR"
+   ]
+  },
+  {
+   "id": "JARUCHO-1",
+   "picks": [
+    "ATL",
+    "CIN",
+    "NYG",
+    "JAX",
+    "TEN"
+   ]
+  },
+  {
+   "id": "JB400MAR-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "CIN",
+    "NYG",
+    "PIT"
+   ]
+  },
+  {
+   "id": "JEFF WONG-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "JAX",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "JEFF WONG-2",
+   "picks": [
+    "CHI",
+    "WSH",
+    "JAX",
+    "BAL",
+    "ARI"
+   ]
+  },
+  {
+   "id": "JEFFREY L-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "IND",
+    "TB",
+    "LAR"
+   ]
+  },
+  {
+   "id": "JELLY-1",
+   "picks": [
+    "CAR",
+    "HOU",
+    "BAL",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "JERRYDABEST-1",
+   "picks": [
+    "CAR",
+    "HOU",
+    "NO",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "JERRYDABEST-2",
+   "picks": [
+    "CAR",
+    "HOU",
+    "NO",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "JIMBOOK-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "MIA",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "JJ & JF-1",
+   "picks": [
+    "LAC",
+    "CHI",
+    "ATL",
+    "BAL",
+    "DAL"
+   ]
+  },
+  {
+   "id": "JJBGROUP-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "PIT",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "JN22-1",
+   "picks": [
+    "SF",
+    "WSH",
+    "GB",
+    "CLE",
+    "JAX"
+   ]
+  },
+  {
+   "id": "JOEKNICK-1",
+   "picks": [
+    "WSH",
+    "MIA",
+    "CIN",
+    "ARI",
+    "LAR"
+   ]
+  },
+  {
+   "id": "JOHNNYVEGAS-1",
+   "picks": [
+    "ATL",
+    "NYG",
+    "IND",
+    "NO",
+    "BAL"
+   ]
+  },
+  {
+   "id": "JORDAN LEFT US-1",
+   "picks": [
+    "LAC",
+    "WSH",
+    "PIT",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "JOY-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "CIN",
+    "NYG",
+    "TB"
+   ]
+  },
+  {
+   "id": "JUNIORALWAYSWINS-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "IND",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "JUST WIN BABY-1",
+   "picks": [
+    "PHI",
+    "ARI",
+    "DAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "JUST WIN BABY-2",
+   "picks": [
+    "PHI",
+    "ARI",
+    "DAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "JUST WIN BABY-3",
+   "picks": [
+    "CHI",
+    "HOU",
+    "NO",
+    "BAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "KBLACK11209-1",
+   "picks": [
+    "PHI",
+    "WSH",
+    "NYG",
+    "NO",
+    "NE"
+   ]
+  },
+  {
+   "id": "KC EXTREME-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "HOU",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "KC EXTREME-2",
+   "picks": [
+    "WSH",
+    "GB",
+    "CLE",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "KDLV-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "CLE",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "KELLY SYNDICATE-1",
+   "picks": [
+    "NO",
+    "PIT",
+    "LAR",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "KENOCOP-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "TB",
+    "NYJ",
+    "DET"
+   ]
+  },
+  {
+   "id": "KENOCOP-2",
+   "picks": [
+    "BUF",
+    "CIN",
+    "CLE",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "KING KONG-1",
+   "picks": [
+    "CHI",
+    "CLE",
+    "JAX",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "KNIGHTS OF NARNIA-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "BAL",
+    "DAL",
+    "KC"
+   ]
+  },
+  {
+   "id": "KNUCKLEDRAGGERS-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "CLE",
+    "TB",
+    "DEN"
+   ]
+  },
+  {
+   "id": "KNUCKLEDRAGGERS-2",
+   "picks": [
+    "BUF",
+    "TB",
+    "PIT",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "LABATT BLUE-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "NYJ",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "LAMBDA LAMBDA LAMBDA-1",
+   "picks": [
+    "WSH",
+    "CIN",
+    "CLE",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "LAZLO HOLLYFELD-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "CAR",
+    "NYJ",
+    "KC"
+   ]
+  },
+  {
+   "id": "LESTER ST BOIS-1",
+   "picks": [
+    "BUF",
+    "JAX",
+    "PIT",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "LETS GO-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "NO",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "LETS GO-2",
+   "picks": [
+    "BUF",
+    "CLE",
+    "NO",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "LETS GO-3",
+   "picks": [
+    "BUF",
+    "CLE",
+    "BAL",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "LETS GO-4",
+   "picks": [
+    "BUF",
+    "CLE",
+    "NO",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "LIBERTY 5-1",
+   "picks": [
+    "NYG",
+    "IND",
+    "PIT",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "LILLIE2022-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "HOU",
+    "NO",
+    "LAR"
+   ]
+  },
+  {
+   "id": "LITTLE BUGGY T-1",
+   "picks": [
+    "SEA",
+    "TB",
+    "LV",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "LITTLE J-1",
+   "picks": [
+    "LAC",
+    "PIT",
+    "LAR",
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "LIVING BY THE ODDS-1",
+   "picks": [
+    "LAC",
+    "CIN",
+    "TEN",
+    "BAL",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "LONDON-1",
+   "picks": [
+    "CHI",
+    "ATL",
+    "MIA",
+    "CAR",
+    "CLE"
+   ]
+  },
+  {
+   "id": "LOS MENCHOS-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "IND",
+    "BAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "LOTS OF SLOTS-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "NYJ",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "LOVE MY BAXTER-1",
+   "picks": [
+    "SEA",
+    "MIA",
+    "NYG",
+    "HOU",
+    "PIT"
+   ]
+  },
+  {
+   "id": "LOVE MY BAXTER-2",
+   "picks": [
+    "SEA",
+    "MIA",
+    "NYG",
+    "HOU",
+    "PIT"
+   ]
+  },
+  {
+   "id": "LUCABABY-1",
+   "picks": [
+    "LAC",
+    "CAR",
+    "CLE",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "LUCABABY-2",
+   "picks": [
+    "ATL",
+    "GB",
+    "TEN",
+    "NO",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "LUCABABY-3",
+   "picks": [
+    "BUF",
+    "CLE",
+    "JAX",
+    "IND",
+    "DET"
+   ]
+  },
+  {
+   "id": "LUCKY ZEBRA-1",
+   "picks": [
+    "CAR",
+    "TEN",
+    "PIT",
+    "LAR",
+    "DEN"
+   ]
+  },
+  {
+   "id": "MAD RUSSIAN-1",
+   "picks": [
+    "CAR",
+    "HOU",
+    "TEN",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MADDDSS-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "NYG",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "MAE CAROLINA-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "GB",
+    "NYG",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAKE IT4BOILERMAKERS-1",
+   "picks": [
+    "GB",
+    "HOU",
+    "IND",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "MAMBA MENTALITY-1",
+   "picks": [
+    "MIA",
+    "NO",
+    "BAL",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MAMMA MIA-1",
+   "picks": [
+    "CHI",
+    "ATL",
+    "NYG",
+    "BAL",
+    "LAR"
+   ]
+  },
+  {
+   "id": "MANTISTOBBOGAN-1",
+   "picks": [
+    "CHI",
+    "HOU",
+    "LAR",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MANTLECRUSHER-1",
+   "picks": [
+    "CHI",
+    "CLE",
+    "TEN",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "MARKEY MARK-1",
+   "picks": [
+    "CAR",
+    "CLE",
+    "IND",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "ATL",
+    "JAX",
+    "NO"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-2",
+   "picks": [
+    "CIN",
+    "CLE",
+    "JAX",
+    "PIT",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-3",
+   "picks": [
+    "CIN",
+    "CLE",
+    "PIT",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-4",
+   "picks": [
+    "SEA",
+    "ATL",
+    "GB",
+    "IND",
+    "NO"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-5",
+   "picks": [
+    "IND",
+    "NYJ",
+    "DAL",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-6",
+   "picks": [
+    "CLE",
+    "JAX",
+    "PIT",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-7",
+   "picks": [
+    "CHI",
+    "ATL",
+    "JAX",
+    "IND",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-8",
+   "picks": [
+    "CHI",
+    "JAX",
+    "IND",
+    "NYJ",
+    "NE"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-9",
+   "picks": [
+    "SEA",
+    "GB",
+    "IND",
+    "NO",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MARVELOUS MARK-10",
+   "picks": [
+    "GB",
+    "CIN",
+    "JAX",
+    "IND",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MATTLEGEND27-1",
+   "picks": [
+    "WSH",
+    "NYG",
+    "HOU",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAYBE TOMORROW-1",
+   "picks": [
+    "ATL",
+    "MIA",
+    "CAR",
+    "NYG",
+    "ARI"
+   ]
+  },
+  {
+   "id": "MAYBE TOMORROW-2",
+   "picks": [
+    "ATL",
+    "MIA",
+    "NYG",
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAYBE TOMORROW-3",
+   "picks": [
+    "ATL",
+    "CAR",
+    "PIT",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAYBE TOMORROW-4",
+   "picks": [
+    "ATL",
+    "MIA",
+    "ARI",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAYBE TOMORROW-5",
+   "picks": [
+    "ATL",
+    "NYG",
+    "PIT",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "MAYZER-1",
+   "picks": [
+    "WSH",
+    "GB",
+    "IND",
+    "TB",
+    "LV"
+   ]
+  },
+  {
+   "id": "MEADOW GOLD-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "NO",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "MEESOMI-1",
+   "picks": [
+    "CHI",
+    "HOU",
+    "TEN",
+    "DET",
+    "KC"
+   ]
+  },
+  {
+   "id": "MEGALODON-1",
+   "picks": [
+    "WSH",
+    "CIN",
+    "JAX",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "TEN",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-2",
+   "picks": [
+    "SF",
+    "SEA",
+    "CLE",
+    "IND",
+    "DEN"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-3",
+   "picks": [
+    "BUF",
+    "CLE",
+    "TEN",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-4",
+   "picks": [
+    "SEA",
+    "BUF",
+    "CIN",
+    "CLE",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-5",
+   "picks": [
+    "SEA",
+    "BUF",
+    "WSH",
+    "GB",
+    "KC"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-6",
+   "picks": [
+    "BUF",
+    "ATL",
+    "NYG",
+    "TEN",
+    "PIT"
+   ]
+  },
+  {
+   "id": "MEYER LANDSCAPING-7",
+   "picks": [
+    "CIN",
+    "NYG",
+    "JAX",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MICHAELANDREW-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "WSH",
+    "NYG",
+    "BAL"
+   ]
+  },
+  {
+   "id": "MIDNIGHTRUN-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CAR",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "MIKE P-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "GB",
+    "CAR",
+    "NYG"
+   ]
+  },
+  {
+   "id": "MIKE P-2",
+   "picks": [
+    "WSH",
+    "JAX",
+    "TEN",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MIKE P-3",
+   "picks": [
+    "ATL",
+    "CAR",
+    "CLE",
+    "JAX",
+    "IND"
+   ]
+  },
+  {
+   "id": "MN. OLE-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CLE",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "MODRA BROTHERS-1",
+   "picks": [
+    "WSH",
+    "HOU",
+    "NYJ",
+    "DAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "MONARCA-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "WSH",
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "id": "MONEY-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "IND",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "MONSTARS-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "HOU",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "MONTANA-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CAR",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "MONTANA-2",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CAR",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "MOONBROOK2026-1",
+   "picks": [
+    "CHI",
+    "HOU",
+    "BAL",
+    "DAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "MOSSEKNUCKLE EARS-1",
+   "picks": [
+    "SEA",
+    "NYG",
+    "TEN",
+    "PIT",
+    "MIN"
+   ]
+  },
+  {
+   "id": "MOTIVATION-1",
+   "picks": [
+    "LAC",
+    "SEA",
+    "BUF",
+    "WSH",
+    "IND"
+   ]
+  },
+  {
+   "id": "MR. DELICIOUS-1",
+   "picks": [
+    "SEA",
+    "GB",
+    "NYG",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "MR. KNOW IT ALL-1",
+   "picks": [
+    "GB",
+    "HOU",
+    "TEN",
+    "BAL",
+    "DEN"
+   ]
+  },
+  {
+   "id": "MTN PICKS-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "DAL",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "MTN PICKS-2",
+   "picks": [
+    "CLE",
+    "TEN",
+    "NO",
+    "BAL",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "MUCKED NUTS-1",
+   "picks": [
+    "LAC",
+    "JAX",
+    "IND",
+    "NYJ",
+    "DAL"
+   ]
+  },
+  {
+   "id": "MUTT & JEFF-1",
+   "picks": [
+    "LAC",
+    "CIN",
+    "CLE",
+    "IND",
+    "TB"
+   ]
+  },
+  {
+   "id": "MYBOYBARRY-1",
+   "picks": [
+    "SF",
+    "JAX",
+    "ARI",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "NASHVILLE ZULTAN-1",
+   "picks": [
+    "CAR",
+    "IND",
+    "LAR",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "NCAAPICKSCHAMP-1",
+   "picks": [
+    "CAR",
+    "CLE",
+    "HOU",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "NED YORK-1",
+   "picks": [
+    "CHI",
+    "ARI",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "NEOPOLITAN-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "IND",
+    "NO",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "NEVADA COWBOY-1",
+   "picks": [
+    "ATL",
+    "NYG",
+    "IND",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "NICKROE-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "ARI",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "NO MA'AM-1",
+   "picks": [
+    "BUF",
+    "CLE",
+    "HOU",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "NOLANDALLA-1",
+   "picks": [
+    "LAC",
+    "PHI",
+    "NYG",
+    "NO",
+    "LV"
+   ]
+  },
+  {
+   "id": "NOLANDALLA-2",
+   "picks": [
+    "HOU",
+    "IND",
+    "NO",
+    "NYJ",
+    "KC"
+   ]
+  },
+  {
+   "id": "NOLANDALLA-3",
+   "picks": [
+    "HOU",
+    "TEN",
+    "NO",
+    "NYJ",
+    "KC"
+   ]
+  },
+  {
+   "id": "NOLANDALLA-4",
+   "picks": [
+    "NYG",
+    "HOU",
+    "IND",
+    "NO",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "NOOZOOMI-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "BAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "NORTH OF THE WALL-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "NYG",
+    "DAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "NOVYGA-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "GB",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "NXI SPORTS-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "GB",
+    "IND",
+    "DEN"
+   ]
+  },
+  {
+   "id": "OFF THE HOOK-1",
+   "picks": [
+    "GB",
+    "CIN",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "OHREBEL9-1",
+   "picks": [
+    "GB",
+    "CAR",
+    "NYG",
+    "HOU",
+    "ARI"
+   ]
+  },
+  {
+   "id": "OLD SCHOOL 78-1",
+   "picks": [
+    "WSH",
+    "CAR",
+    "CLE",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "ON MY WAY-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "HOU",
+    "LAR",
+    "DEN"
+   ]
+  },
+  {
+   "id": "ON MY WAY-2",
+   "picks": [
+    "BUF",
+    "CAR",
+    "NYG",
+    "HOU",
+    "LAR"
+   ]
+  },
+  {
+   "id": "ONO-1",
+   "picks": [
+    "PHI",
+    "ATL",
+    "NO",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "OREGON STOMP-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "NO",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "OREGON STOMP-2",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CIN",
+    "JAX",
+    "TEN"
+   ]
+  },
+  {
+   "id": "OTHMER99-1",
+   "picks": [
+    "LAC",
+    "NYG",
+    "JAX",
+    "IND",
+    "LV"
+   ]
+  },
+  {
+   "id": "PALMSPLAZA-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CLE",
+    "HOU",
+    "PIT"
+   ]
+  },
+  {
+   "id": "PAPPY VAN HENKEL-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "HOU",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "PAPPY VAN HENKEL-2",
+   "picks": [
+    "ATL",
+    "NYG",
+    "TEN",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "PATRIOTS6-1",
+   "picks": [
+    "CHI",
+    "TEN",
+    "DAL",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "PEBBLES DAD-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "HOU",
+    "TEN",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "PERFECTH-1",
+   "picks": [
+    "GB",
+    "HOU",
+    "ARI",
+    "DEN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "PERRO JALISCIENCE-1",
+   "picks": [
+    "LAC",
+    "ATL",
+    "MIA",
+    "NO",
+    "LV"
+   ]
+  },
+  {
+   "id": "PERSIAN PRINCESS-1",
+   "picks": [
+    "GB",
+    "NYG",
+    "HOU",
+    "BAL",
+    "DEN"
+   ]
+  },
+  {
+   "id": "PHAT LIPP-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "DAL",
+    "DEN",
+    "MIN"
+   ]
+  },
+  {
+   "id": "PHATCAT-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "PITTBULL-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "GB",
+    "CAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "PLAY IT DOWN 1-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "NYG",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "PLAY IT DOWN 1-2",
+   "picks": [
+    "WSH",
+    "CIN",
+    "NYG",
+    "TB",
+    "DET"
+   ]
+  },
+  {
+   "id": "PLAYMAKERS-1",
+   "picks": [
+    "BUF",
+    "IND",
+    "LAR",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "PLUMP-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "CLE",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "POINTSONTHEPACKAGE-1",
+   "picks": [
+    "HOU",
+    "NO",
+    "LAR",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "POPS2008-1",
+   "picks": [
+    "NYG",
+    "JAX",
+    "IND",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "POPS2008-2",
+   "picks": [
+    "CHI",
+    "ATL",
+    "NYG",
+    "BAL",
+    "DEN"
+   ]
+  },
+  {
+   "id": "POPS2008-3",
+   "picks": [
+    "PHI",
+    "CHI",
+    "CAR",
+    "NYJ",
+    "DAL"
+   ]
+  },
+  {
+   "id": "PORKCHOP EXPRESS1970-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "IND",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "POTATO KMISH-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "CAR",
+    "NYG",
+    "DET"
+   ]
+  },
+  {
+   "id": "PREJACKBETTORS-1",
+   "picks": [
+    "CHI",
+    "GB",
+    "BAL",
+    "NYJ",
+    "LAR"
+   ]
+  },
+  {
+   "id": "PRITCH-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "IND",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "PRITCH-2",
+   "picks": [
+    "PHI",
+    "BUF",
+    "IND",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "PRITCH-3",
+   "picks": [
+    "PHI",
+    "BUF",
+    "IND",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "PULL TAB POSSE-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "PIT",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "PUTTHEMONEYINTHEBAG-1",
+   "picks": [
+    "ATL",
+    "NO",
+    "BAL",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "QUEENS GAMBIT-1",
+   "picks": [
+    "NYG",
+    "PIT",
+    "ARI",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "QUINTET-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "BUF",
+    "PIT",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "RACINE BOOMERS-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "JAX",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "RAINMAN-1",
+   "picks": [
+    "GB",
+    "CAR",
+    "JAX",
+    "TEN",
+    "NO"
+   ]
+  },
+  {
+   "id": "RAINMAN-2",
+   "picks": [
+    "GB",
+    "CAR",
+    "JAX",
+    "TEN",
+    "NO"
+   ]
+  },
+  {
+   "id": "RAMBLENSHOOT-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "CIN",
+    "LAR"
+   ]
+  },
+  {
+   "id": "REAL MEN OF GENIUS-1",
+   "picks": [
+    "SEA",
+    "IND",
+    "BAL",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "RICH N SASSY-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "HOU",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "RIGGED NFL-1",
+   "picks": [
+    "CHI",
+    "NYG",
+    "LV",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "RIPKINGS-1",
+   "picks": [
+    "SEA",
+    "CIN",
+    "HOU",
+    "IND",
+    "DAL"
+   ]
+  },
+  {
+   "id": "RIPSAW-1",
+   "picks": [
+    "BUF",
+    "HOU",
+    "IND",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "RJ551155-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "ATL",
+    "MIA",
+    "CAR"
+   ]
+  },
+  {
+   "id": "RJ551155-2",
+   "picks": [
+    "PHI",
+    "BUF",
+    "ATL",
+    "MIA",
+    "CAR"
+   ]
+  },
+  {
+   "id": "RJ551155-3",
+   "picks": [
+    "PHI",
+    "CHI",
+    "ATL",
+    "MIA",
+    "CAR"
+   ]
+  },
+  {
+   "id": "RJ551155-4",
+   "picks": [
+    "PHI",
+    "BUF",
+    "ATL",
+    "MIA",
+    "CAR"
+   ]
+  },
+  {
+   "id": "RJ551155-5",
+   "picks": [
+    "SEA",
+    "CHI",
+    "ATL",
+    "MIA",
+    "CAR"
+   ]
+  },
+  {
+   "id": "ROLL THE IRON DICE-1",
+   "picks": [
+    "BUF",
+    "NYG",
+    "NO",
+    "BAL",
+    "KC"
+   ]
+  },
+  {
+   "id": "RONC AND ROLL-1",
+   "picks": [
+    "CHI",
+    "NYG",
+    "TEN",
+    "NO",
+    "DET"
+   ]
+  },
+  {
+   "id": "ROUGHRIDER39-1",
+   "picks": [
+    "CAR",
+    "LAR",
+    "LV",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "ROXBOROUGH-1",
+   "picks": [
+    "ATL",
+    "CAR",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "RUN N GUN-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "PIT",
+    "DEN",
+    "KC"
+   ]
+  },
+  {
+   "id": "RUSH YYZ 2112-1",
+   "picks": [
+    "IND",
+    "PIT",
+    "NYJ",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "RUSSATA-1",
+   "picks": [
+    "GB",
+    "NYG",
+    "NO",
+    "ARI",
+    "NE"
+   ]
+  },
+  {
+   "id": "SA247LLC-1",
+   "picks": [
+    "PHI",
+    "HOU",
+    "NO",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "SALVY69-1",
+   "picks": [
+    "LAC",
+    "PHI",
+    "BUF",
+    "WSH",
+    "CAR"
+   ]
+  },
+  {
+   "id": "SAM AMEESH-1",
+   "picks": [
+    "CIN",
+    "CLE",
+    "PIT",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "SANS SOUCI-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "CAR",
+    "TEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "SAVASTANO2-1",
+   "picks": [
+    "LAC",
+    "CHI",
+    "GB",
+    "NYG",
+    "PIT"
+   ]
+  },
+  {
+   "id": "SAY 10-1",
+   "picks": [
+    "NYG",
+    "HOU",
+    "IND",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "SCHEMATIC ADVANTAGE-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "CLE",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "SCHPEW-1",
+   "picks": [
+    "MIA",
+    "CAR",
+    "CLE",
+    "IND",
+    "LV"
+   ]
+  },
+  {
+   "id": "SCS-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "LAR",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "SEANS DOLPHINS-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "PIT",
+    "DAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "SEANS DOLPHINS-2",
+   "picks": [
+    "PHI",
+    "GB",
+    "CAR",
+    "NYG",
+    "NE"
+   ]
+  },
+  {
+   "id": "SEANS DOLPHINS-3",
+   "picks": [
+    "NYG",
+    "NYJ",
+    "DAL",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "SEANS DOLPHINS-4",
+   "picks": [
+    "ATL",
+    "TB",
+    "PIT",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "SEANS DOLPHINS-5",
+   "picks": [
+    "ATL",
+    "CAR",
+    "NYG",
+    "NYJ",
+    "MIN"
+   ]
+  },
+  {
+   "id": "SEATTLE PADDLE-1",
+   "picks": [
+    "CIN",
+    "NO",
+    "BAL",
+    "ARI",
+    "MIN"
+   ]
+  },
+  {
+   "id": "SELECT WEST-1",
+   "picks": [
+    "WSH",
+    "CLE",
+    "IND",
+    "PIT",
+    "NE"
+   ]
+  },
+  {
+   "id": "SELECT WEST-2",
+   "picks": [
+    "CAR",
+    "JAX",
+    "IND",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "SHERRY PEATTY-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "BAL",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "SHERRY PEATTY-2",
+   "picks": [
+    "LAC",
+    "CAR",
+    "TEN",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "SHINEBOX-1",
+   "picks": [
+    "LAC",
+    "NO",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "SHREWS-1",
+   "picks": [
+    "CHI",
+    "NYG",
+    "PIT",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "SIHAMBASONKE-1",
+   "picks": [
+    "GB",
+    "CLE",
+    "TEN",
+    "DEN",
+    "NE"
+   ]
+  },
+  {
+   "id": "SLOMO-1",
+   "picks": [
+    "BUF",
+    "NO",
+    "PIT",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "SMOGSTRANGLER-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "HOU",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "SMOKY HILL ELITE-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "CAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "SMOOSH-1",
+   "picks": [
+    "LAC",
+    "ATL",
+    "CLE",
+    "NYJ",
+    "DAL"
+   ]
+  },
+  {
+   "id": "SOONER LEGENDS-1",
+   "picks": [
+    "SEA",
+    "MIA",
+    "PIT",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "SOUTH BAY-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CAR",
+    "BAL",
+    "LV"
+   ]
+  },
+  {
+   "id": "SPECTRE-1",
+   "picks": [
+    "CIN",
+    "PIT",
+    "DAL",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "SPORTSRAGE-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "CIN",
+    "NYG",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "STAG CAPITAL-1",
+   "picks": [
+    "CAR",
+    "CLE",
+    "IND",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "STATMAN27-1",
+   "picks": [
+    "PHI",
+    "BUF",
+    "CIN",
+    "TB",
+    "DAL"
+   ]
+  },
+  {
+   "id": "STEAMSPORTS-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "HOU",
+    "IND",
+    "TB"
+   ]
+  },
+  {
+   "id": "STEELCITYSTEVE-1",
+   "picks": [
+    "WSH",
+    "NYG",
+    "PIT",
+    "NYJ",
+    "LAR"
+   ]
+  },
+  {
+   "id": "STEELCOW11-1",
+   "picks": [
+    "LAC",
+    "HOU",
+    "TEN",
+    "DAL",
+    "NE"
+   ]
+  },
+  {
+   "id": "STEELCURTAIN-1",
+   "picks": [
+    "ATL",
+    "GB",
+    "IND",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "STERNZCUSE-1",
+   "picks": [
+    "CLE",
+    "HOU",
+    "ARI",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "STICKMAN333-1",
+   "picks": [
+    "LAC",
+    "BUF",
+    "CLE",
+    "IND",
+    "LAR"
+   ]
+  },
+  {
+   "id": "STYLIN-1",
+   "picks": [
+    "ATL",
+    "CLE",
+    "JAX",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "SUNSHINE SMOKERS-1",
+   "picks": [
+    "ATL",
+    "BAL",
+    "NYJ",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "SWAMP KING-1",
+   "picks": [
+    "CHI",
+    "CIN",
+    "CLE",
+    "HOU",
+    "PIT"
+   ]
+  },
+  {
+   "id": "SWDBETS-1",
+   "picks": [
+    "CAR",
+    "CLE",
+    "PIT",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "T+B4EVA-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "PIT",
+    "DEN",
+    "DET"
+   ]
+  },
+  {
+   "id": "TA2-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "TA2-2",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "NYJ",
+    "LV"
+   ]
+  },
+  {
+   "id": "TA2-3",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CLE",
+    "HOU",
+    "TB"
+   ]
+  },
+  {
+   "id": "TAIL PARTY-1",
+   "picks": [
+    "PHI",
+    "ATL",
+    "NO",
+    "ARI",
+    "LV"
+   ]
+  },
+  {
+   "id": "TANKO DESTRUCTO-1",
+   "picks": [
+    "LAC",
+    "CAR",
+    "HOU",
+    "DAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "TEAM SNOOZE-1",
+   "picks": [
+    "SEA",
+    "BUF",
+    "CIN",
+    "IND",
+    "PIT"
+   ]
+  },
+  {
+   "id": "TEAMNEWTON-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "MIA",
+    "CIN",
+    "DET"
+   ]
+  },
+  {
+   "id": "TEAMNEWTON-2",
+   "picks": [
+    "IND",
+    "PIT",
+    "LAR",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "THE CLE SIX PACK-1",
+   "picks": [
+    "CIN",
+    "IND",
+    "PIT",
+    "LAR",
+    "MIN"
+   ]
+  },
+  {
+   "id": "THE DONATION CLUB-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "CLE",
+    "BAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "THE DONATION CLUB-2",
+   "picks": [
+    "WSH",
+    "CAR",
+    "TEN",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "THE MAD GENIUS-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "DEN",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "THE PROGNOSTICATOR-1",
+   "picks": [
+    "MIA",
+    "CIN",
+    "HOU",
+    "NO",
+    "LV"
+   ]
+  },
+  {
+   "id": "THEBIGHORSE-1",
+   "picks": [
+    "CHI",
+    "CLE",
+    "BAL",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "THEBOYSFROMILLINOIS-1",
+   "picks": [
+    "CIN",
+    "NYG",
+    "TEN",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "THEREALWANNABEE-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "NYJ",
+    "DAL",
+    "DEN"
+   ]
+  },
+  {
+   "id": "THINK LIKE SAM-1",
+   "picks": [
+    "CIN",
+    "NO",
+    "BAL",
+    "ARI",
+    "KC"
+   ]
+  },
+  {
+   "id": "THOMAS HEWITT-1",
+   "picks": [
+    "LAC",
+    "CHI",
+    "CIN",
+    "LAR",
+    "DEN"
+   ]
+  },
+  {
+   "id": "THREAD CLOD FOOL-1",
+   "picks": [
+    "LAC",
+    "CHI",
+    "MIA",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "THROB-1",
+   "picks": [
+    "SF",
+    "CIN",
+    "NYJ",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "TIRED BLOOD-1",
+   "picks": [
+    "PHI",
+    "CHI",
+    "JAX",
+    "TB",
+    "LAR"
+   ]
+  },
+  {
+   "id": "TIRED BLOOD-2",
+   "picks": [
+    "GB",
+    "NYG",
+    "TB",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "TONY GAMBLES-1",
+   "picks": [
+    "ATL",
+    "CIN",
+    "NYG",
+    "IND",
+    "MIN"
+   ]
+  },
+  {
+   "id": "TONY GAMBLES-2",
+   "picks": [
+    "PHI",
+    "CHI",
+    "CLE",
+    "JAX",
+    "BAL"
+   ]
+  },
+  {
+   "id": "TOROK9R-1",
+   "picks": [
+    "NYG",
+    "HOU",
+    "IND",
+    "PIT",
+    "LV"
+   ]
+  },
+  {
+   "id": "TOROK9R-2",
+   "picks": [
+    "CAR",
+    "HOU",
+    "IND",
+    "PIT",
+    "LAR"
+   ]
+  },
+  {
+   "id": "TRIPLV-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CAR",
+    "HOU",
+    "IND"
+   ]
+  },
+  {
+   "id": "TRIPLV-2",
+   "picks": [
+    "TB",
+    "PIT",
+    "ARI",
+    "DAL",
+    "KC"
+   ]
+  },
+  {
+   "id": "TRIPLV-3",
+   "picks": [
+    "PHI",
+    "MIA",
+    "TEN",
+    "ARI",
+    "DAL"
+   ]
+  },
+  {
+   "id": "TRIPLV-4",
+   "picks": [
+    "SEA",
+    "BAL",
+    "DAL",
+    "DET",
+    "KC"
+   ]
+  },
+  {
+   "id": "TRIPLV-5",
+   "picks": [
+    "SEA",
+    "MIA",
+    "JAX",
+    "PIT",
+    "NE"
+   ]
+  },
+  {
+   "id": "TRIPLV-6",
+   "picks": [
+    "NO",
+    "BAL",
+    "NYJ",
+    "LAR",
+    "NE"
+   ]
+  },
+  {
+   "id": "TRIPLV-7",
+   "picks": [
+    "PHI",
+    "PIT",
+    "LAR",
+    "MIN",
+    "NE"
+   ]
+  },
+  {
+   "id": "TRIPLV-8",
+   "picks": [
+    "WSH",
+    "GB",
+    "IND",
+    "TB",
+    "NE"
+   ]
+  },
+  {
+   "id": "TRIPLV-9",
+   "picks": [
+    "ATL",
+    "MIA",
+    "TEN",
+    "NO",
+    "KC"
+   ]
+  },
+  {
+   "id": "TRIPLV-10",
+   "picks": [
+    "PHI",
+    "GB",
+    "HOU",
+    "BAL",
+    "KC"
+   ]
+  },
+  {
+   "id": "TUESDAY GROUP REJECT-1",
+   "picks": [
+    "PHI",
+    "CIN",
+    "CLE",
+    "ARI",
+    "LAR"
+   ]
+  },
+  {
+   "id": "UGLY POOCHES-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "NYG",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "UNDERS4PETE-1",
+   "picks": [
+    "PHI",
+    "CIN",
+    "IND",
+    "PIT",
+    "ARI"
+   ]
+  },
+  {
+   "id": "VEGASPORTSLINE-1",
+   "picks": [
+    "MIA",
+    "TEN",
+    "PIT",
+    "ARI",
+    "LAR"
+   ]
+  },
+  {
+   "id": "VOLARE CIECO-1",
+   "picks": [
+    "MIA",
+    "CAR",
+    "CLE",
+    "HOU",
+    "TB"
+   ]
+  },
+  {
+   "id": "VOLARE CIECO-2",
+   "picks": [
+    "MIA",
+    "CAR",
+    "CLE",
+    "HOU",
+    "TB"
+   ]
+  },
+  {
+   "id": "VOLS1255-1",
+   "picks": [
+    "CHI",
+    "WSH",
+    "HOU",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "VOLS1255-2",
+   "picks": [
+    "WSH",
+    "CIN",
+    "HOU",
+    "IND",
+    "DET"
+   ]
+  },
+  {
+   "id": "WAGER MCGEE-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "GB",
+    "JAX",
+    "KC"
+   ]
+  },
+  {
+   "id": "WAGS45-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "BUF",
+    "NO",
+    "DET"
+   ]
+  },
+  {
+   "id": "WAGS45-2",
+   "picks": [
+    "NO",
+    "NYJ",
+    "LAR",
+    "LV",
+    "KC"
+   ]
+  },
+  {
+   "id": "WAGS45-3",
+   "picks": [
+    "ATL",
+    "GB",
+    "NO",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "WAGS45-4",
+   "picks": [
+    "BUF",
+    "NYG",
+    "NO",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "WAKECOOPER-1",
+   "picks": [
+    "PHI",
+    "NYG",
+    "HOU",
+    "LV",
+    "MIN"
+   ]
+  },
+  {
+   "id": "WALPERSPACH-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "NYG",
+    "TEN",
+    "NYJ"
+   ]
+  },
+  {
+   "id": "WANNABEE-1",
+   "picks": [
+    "BUF",
+    "GB",
+    "CLE",
+    "NO",
+    "MIN"
+   ]
+  },
+  {
+   "id": "WANNABEE-2",
+   "picks": [
+    "BUF",
+    "CAR",
+    "CLE",
+    "NO",
+    "MIN"
+   ]
+  },
+  {
+   "id": "WAREHOUSE LIVE-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "JAX",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "WARZ1-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "GB",
+    "TB",
+    "DET"
+   ]
+  },
+  {
+   "id": "WAYNESWORLD-1",
+   "picks": [
+    "BUF",
+    "CIN",
+    "CLE",
+    "HOU",
+    "TEN"
+   ]
+  },
+  {
+   "id": "WEDIDWELL-1",
+   "picks": [
+    "GB",
+    "CIN",
+    "IND",
+    "NYJ",
+    "LAR"
+   ]
+  },
+  {
+   "id": "WESLEYS DAD-1",
+   "picks": [
+    "IND",
+    "BAL",
+    "NYJ",
+    "DAL",
+    "MIN"
+   ]
+  },
+  {
+   "id": "WHALE HELLO-1",
+   "picks": [
+    "CHI",
+    "CAR",
+    "CLE",
+    "TEN",
+    "PIT"
+   ]
+  },
+  {
+   "id": "WHITE BUFFALO-1",
+   "picks": [
+    "SEA",
+    "CLE",
+    "HOU",
+    "NO",
+    "KC"
+   ]
+  },
+  {
+   "id": "WHODEY702-1",
+   "picks": [
+    "NYG",
+    "PIT",
+    "NYJ",
+    "DAL",
+    "DET"
+   ]
+  },
+  {
+   "id": "WHONEEDS5-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "CIN",
+    "NYG",
+    "DET"
+   ]
+  },
+  {
+   "id": "WHOSONFIRST-1",
+   "picks": [
+    "CIN",
+    "JAX",
+    "TB",
+    "LAR",
+    "LV"
+   ]
+  },
+  {
+   "id": "WILLY BALTERS-1",
+   "picks": [
+    "BUF",
+    "CAR",
+    "TEN",
+    "MIN",
+    "KC"
+   ]
+  },
+  {
+   "id": "WINNING ANGLE-1",
+   "picks": [
+    "SF",
+    "SEA",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "WITCHING HOUR-1",
+   "picks": [
+    "CAR",
+    "IND",
+    "PIT",
+    "ARI",
+    "DET"
+   ]
+  },
+  {
+   "id": "WOCOMO-1",
+   "picks": [
+    "BUF",
+    "WSH",
+    "GB",
+    "HOU",
+    "LV"
+   ]
+  },
+  {
+   "id": "WOLFDOG-1",
+   "picks": [
+    "SEA",
+    "CHI",
+    "CLE",
+    "ARI",
+    "LAR"
+   ]
+  },
+  {
+   "id": "WOLFGANG-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "NYJ",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "YKNOTS-1",
+   "picks": [
+    "CAR",
+    "NO",
+    "PIT",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "YKNOTS-2",
+   "picks": [
+    "CAR",
+    "PIT",
+    "LAR",
+    "DET",
+    "NE"
+   ]
+  },
+  {
+   "id": "YYCPTY-1",
+   "picks": [
+    "SEA",
+    "WSH",
+    "JAX",
+    "PIT",
+    "DET"
+   ]
+  },
+  {
+   "id": "YYUR YYUB ICUR YY4ME-1",
+   "picks": [
+    "GB",
+    "JAX",
+    "PIT",
+    "LAR",
+    "DET"
+   ]
+  },
+  {
+   "id": "ZINNO-1",
+   "picks": [
+    "CAR",
+    "NYG",
+    "JAX",
+    "LV",
+    "NE"
+   ]
+  },
+  {
+   "id": "ZMVPB-1",
+   "picks": [
+    "LAC",
+    "WSH",
+    "CIN",
+    "IND",
+    "DET"
+   ]
+  },
+  {
+   "id": "ZONIS20-1",
+   "picks": [
+    "WSH",
+    "CAR",
+    "HOU",
+    "NYJ",
+    "DEN"
+   ]
+  },
+  {
+   "id": "ZWEI BRUDER-1",
+   "picks": [
+    "CIN",
+    "HOU",
+    "ARI",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "ZWEI BRUDER-2",
+   "picks": [
+    "CIN",
+    "HOU",
+    "ARI",
+    "LV",
+    "DET"
+   ]
+  },
+  {
+   "id": "ZWEI BRUDER-3",
+   "picks": [
+    "SEA",
+    "WSH",
+    "GB",
+    "HOU",
+    "KC"
+   ]
+  },
+  {
+   "id": "ZWEI BRUDER-4",
+   "picks": [
+    "CIN",
+    "NYG",
+    "TEN",
+    "ARI",
+    "LV"
+   ]
+  }
+ ]
+}
