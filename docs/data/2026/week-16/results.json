@@ -2,26 +2,26 @@
  "week": 16,
  "games": [
   {
+   "espn_id": "401873142",
+   "kickoff": "2026-12-25T21:30Z",
+   "state": "in",
+   "detail": "1:47 - 4th",
+   "status": "STATUS_IN_PROGRESS",
+   "home": "DEN",
+   "home_score": 17,
+   "away": "BUF",
+   "away_score": 17
+  },
+  {
    "espn_id": "401873141",
    "kickoff": "2026-12-25T18:00Z",
-   "state": "in",
-   "detail": "8:48 - 4th",
-   "status": "STATUS_IN_PROGRESS",
+   "state": "post",
+   "detail": "Final",
+   "status": "STATUS_FINAL",
    "home": "CHI",
    "home_score": 21,
    "away": "GB",
-   "away_score": 10
-  },
-  {
-   "espn_id": "401873142",
-   "kickoff": "2026-12-25T21:30Z",
-   "state": "pre",
-   "detail": "12/25 - 4:30 PM EST",
-   "status": "STATUS_SCHEDULED",
-   "home": "DEN",
-   "home_score": 0,
-   "away": "BUF",
-   "away_score": 0
+   "away_score": 19
   },
   {
    "espn_id": "401873143",
