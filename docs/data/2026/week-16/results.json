@@ -4,68 +4,68 @@
   {
    "espn_id": "401873146",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "4:25 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "ATL",
-   "home_score": 0,
+   "home_score": 6,
    "away": "TB",
-   "away_score": 0
+   "away_score": 23
   },
   {
    "espn_id": "401873150",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "6:28 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "MIA",
-   "home_score": 0,
+   "home_score": 10,
    "away": "LAC",
-   "away_score": 0
+   "away_score": 12
   },
   {
    "espn_id": "401873148",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "8:30 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "NO",
-   "home_score": 0,
+   "home_score": 21,
    "away": "ARI",
-   "away_score": 0
+   "away_score": 16
   },
   {
    "espn_id": "401873151",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "8:29 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "NYJ",
-   "home_score": 0,
+   "home_score": 24,
    "away": "NE",
    "away_score": 0
   },
   {
    "espn_id": "401873144",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "5:36 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "PIT",
    "home_score": 0,
    "away": "CAR",
-   "away_score": 0
+   "away_score": 7
   },
   {
    "espn_id": "401873149",
    "kickoff": "2026-12-27T18:00Z",
-   "state": "pre",
-   "detail": "12/27 - 1:00 PM EST",
-   "status": "STATUS_SCHEDULED",
+   "state": "in",
+   "detail": "5:48 - 3rd",
+   "status": "STATUS_IN_PROGRESS",
    "home": "BAL",
-   "home_score": 0,
+   "home_score": 20,
    "away": "CLE",
-   "away_score": 0
+   "away_score": 6
   },
   {
    "espn_id": "401873152",
