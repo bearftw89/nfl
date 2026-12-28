@@ -1,7 +1,6 @@
 {
- "updated": "2026-12-28T05:06:26+00:00",
+ "updated": "2026-12-28T14:20:20+00:00",
  "lines": [
-  "wrote results week 16 (15/16 final)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
@@ -12,8 +11,8 @@
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
   "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
-  "circa: found 4 current-season PDFs (millio card wk16, millio picks wk16, survivor picks wk16, survivor used wk16)",
-  "! circa survivor availability week 16: only 54 rows; keeping old data, not a run failure",
-  "! circa survivor picks week 16: 54 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
+  "circa: found 5 current-season PDFs (millio card wk16, millio picks wk16, millio standings wk15, survivor picks wk16, survivor used wk16)",
+  "! circa survivor availability week 16: only 56 rows; keeping old data, not a run failure",
+  "! circa survivor picks week 16: 56 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
  ]
 }
