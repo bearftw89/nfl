@@ -1,19 +1,23 @@
 {
- "updated": "2026-12-29T15:08:20+00:00",
+ "updated": "2026-12-29T21:51:18+00:00",
  "lines": [
+  "wrote docs/data/2026/week-16/standings.json (596 rows)",
   "college card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
   "college standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
   "college week 11: no ESPN game found for 1: ['OLE MISS v OKLAHOMA']",
   "gold card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
   "gold picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
-  "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+  "gold standings: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
+  "gold standings week 16: 66",
   "survivor card: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
   "survivor picks: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
-  "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
-  "circa: found 5 current-season PDFs (millio card wk16, millio picks wk16, millio standings wk15, survivor picks wk16, survivor used wk16)",
+  "survivor used: weeks listed [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
+  "survivor used-teams through week 16: 2 entries alive",
+  "circa: found 4 current-season PDFs (millio picks wk16, millio standings wk16, survivor picks wk16, survivor used wk17)",
   "! circa millio picks week 16: 404 from https://www.circasports.com/wp-content/uploads/2026/12/Circa-Sports-Million-VIII-Week-16-Selection-Counts.pdf",
-  "! circa survivor availability week 16: only 56 rows; keeping old data, not a run failure",
-  "! circa survivor picks week 16: 56 entries are below the minimum and do not match the availability list; keeping old data, not a run failure"
+  "circa millio standings week 16: 5789 rows",
+  "! circa survivor picks week 16: 404 from https://www.circasports.com/wp-content/uploads/2026/12/Circa-Survivor-2026-Week-16b-Selections.pdf",
+  "! circa survivor availability week 17: only 43 rows; keeping old data, not a run failure"
  ]
 }
