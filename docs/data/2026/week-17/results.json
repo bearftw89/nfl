@@ -1,0 +1,181 @@
+{
+ "week": 17,
+ "games": [
+  {
+   "espn_id": "401873156",
+   "kickoff": "2027-01-01T01:15Z",
+   "state": "pre",
+   "detail": "12/31 - 8:15 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "CIN",
+   "home_score": 0,
+   "away": "BAL",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873160",
+   "kickoff": "2027-01-02T21:30Z",
+   "state": "pre",
+   "detail": "1/2 - 4:30 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "JAX",
+   "home_score": 0,
+   "away": "WSH",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873158",
+   "kickoff": "2027-01-03T01:00Z",
+   "state": "pre",
+   "detail": "1/2 - 8:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "LAC",
+   "home_score": 0,
+   "away": "KC",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873164",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "ATL",
+   "home_score": 0,
+   "away": "NO",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873162",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "CLE",
+   "home_score": 0,
+   "away": "IND",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873165",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "DAL",
+   "home_score": 0,
+   "away": "NYG",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873166",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "TEN",
+   "home_score": 0,
+   "away": "PIT",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873161",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "MIA",
+   "home_score": 0,
+   "away": "BUF",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873163",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "NYJ",
+   "home_score": 0,
+   "away": "MIN",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873159",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "TB",
+   "home_score": 0,
+   "away": "LAR",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873167",
+   "kickoff": "2027-01-03T18:00Z",
+   "state": "pre",
+   "detail": "1/3 - 1:00 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "CAR",
+   "home_score": 0,
+   "away": "SEA",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873168",
+   "kickoff": "2027-01-03T21:05Z",
+   "state": "pre",
+   "detail": "1/3 - 4:05 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "ARI",
+   "home_score": 0,
+   "away": "LV",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873169",
+   "kickoff": "2027-01-03T21:25Z",
+   "state": "pre",
+   "detail": "1/3 - 4:25 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "CHI",
+   "home_score": 0,
+   "away": "DET",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873170",
+   "kickoff": "2027-01-03T21:25Z",
+   "state": "pre",
+   "detail": "1/3 - 4:25 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "SF",
+   "home_score": 0,
+   "away": "PHI",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873157",
+   "kickoff": "2027-01-04T01:20Z",
+   "state": "pre",
+   "detail": "1/3 - 8:20 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "NE",
+   "home_score": 0,
+   "away": "DEN",
+   "away_score": 0
+  },
+  {
+   "espn_id": "401873171",
+   "kickoff": "2027-01-05T01:15Z",
+   "state": "pre",
+   "detail": "1/4 - 8:15 PM EST",
+   "status": "STATUS_SCHEDULED",
+   "home": "GB",
+   "home_score": 0,
+   "away": "HOU",
+   "away_score": 0
+  }
+ ]
+}
