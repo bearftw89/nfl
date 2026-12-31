@@ -82,6 +82,11 @@
    "card": true,
    "picks": true,
    "standings": true
+  },
+  "17": {
+   "card": true,
+   "picks": false,
+   "standings": false
   }
  }
 }
